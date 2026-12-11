@@ -62,6 +62,7 @@ if t.TYPE_CHECKING:
     from .loaders import BaseLoader
 
 _env_bound = t.TypeVar("_env_bound", bound="Environment")
+_dict_attributes = frozenset(dir({}))
 
 
 # for direct template usage we have up to ten living environments
@@ -486,10 +487,17 @@ class Environment:
         """Get an item or attribute of an object but prefer the attribute.
         Unlike :meth:`getitem` the attribute *must* be a string.
         """
-        try:
-            return getattr(obj, attribute)
-        except AttributeError:
-            pass
+        # An exact dict has a fixed set of attributes. A template such as
+        # {{ order.id }} can read an ordinary key without raising AttributeError.
+        if (
+            type(obj) is not dict
+            or type(attribute) is not str
+            or attribute in _dict_attributes
+        ):
+            try:
+                return getattr(obj, attribute)
+            except AttributeError:
+                pass
         try:
             return obj[attribute]
         except (TypeError, LookupError, AttributeError):

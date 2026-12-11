@@ -41,6 +41,18 @@ class TestExtendedAPI:
         t = e.from_string("{% for item in seq %}|{{ item }}{% endfor %}")
         assert t.render(seq=(None, 1, "foo")) == "||1|foo"
 
+    def test_dictionary_attribute_lookup(self, env):
+        class Order(dict):
+            id = "attribute"
+
+        class UnhashableName(str):
+            __hash__ = None
+
+        assert env.getattr({"id": 7}, "id") == 7
+        assert is_undefined(env.getattr({}, "id"))
+        assert env.getattr(Order(id=7), "id") == "attribute"
+        assert is_undefined(env.getattr({}, UnhashableName("id")))
+
     def test_finalize_constant_expression(self):
         e = Environment(finalize=lambda v: "" if v is None else v)
         t = e.from_string("<{{ none }}>")

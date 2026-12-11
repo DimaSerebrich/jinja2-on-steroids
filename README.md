@@ -1,4 +1,8 @@
-# Jinja
+# Jinja2 on Steroids
+
+This fork of Jinja2 3.1.6 speeds up dotted template lookups on plain Python dictionaries. Built-in dictionary attributes such as `items` keep their usual precedence over a key of the same name. Install this checkout with `python -m pip install .` and import `jinja2` as usual. [Python on Steroids workspace and benchmarks](https://github.com/DimaSerebrich/python-on-steroids/blob/codex/cpython-3.15.3/libraries/README.md)
+
+## Jinja
 
 Jinja is a fast, expressive, extensible templating engine. Special
 placeholders in the template allow writing code similar to Python
