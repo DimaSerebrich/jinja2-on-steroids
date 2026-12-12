@@ -158,17 +158,11 @@ class Symbols:
         return rv
 
     def dump_param_targets(self) -> t.Set[str]:
-        rv = set()
-        node: t.Optional[Symbols] = self
-
-        while node is not None:
-            for target, (instr, _) in self.loads.items():
-                if instr == VAR_LOAD_PARAMETER:
-                    rv.add(target)
-
-            node = node.parent
-
-        return rv
+        return {
+            target
+            for target, (instr, _) in self.loads.items()
+            if instr == VAR_LOAD_PARAMETER
+        }
 
 
 class RootVisitor(NodeVisitor):

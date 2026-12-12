@@ -1297,7 +1297,7 @@ async def do_groupby(
         default=default,
     )
     out = [
-        _GroupTuple(key, await auto_to_list(values))
+        _GroupTuple(key, list(values))
         for key, values in groupby(sorted(await auto_to_list(value), key=expr), expr)
     ]
 

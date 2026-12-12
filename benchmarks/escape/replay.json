@@ -1,0 +1,623 @@
+{
+  "common": {
+    "html_sha256": "54643f006a2fd4b603134cc4110426c898895c853ca7b3635d0f80d68e8eb3c9",
+    "html_bytes": 13829,
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "accelerator": "_speedups.cpython-315-darwin.so"
+  },
+  "python": {
+    "previous_fork": "3.15.3 (main, Dec 11 2026, 19:59:24) [Clang 21.0.0 (clang-2100.4.1.1)]",
+    "fork": "3.15.3 (main, Dec 11 2026, 20:05:57) [Clang 21.0.0 (clang-2100.4.1.1)]"
+  },
+  "repeats": {
+    "escape_page_inputs": 400,
+    "stringify_page_integers": 2000
+  },
+  "executable_sha256": {
+    "previous_fork": "222153724edb9ebca532a12dc88fff4d7b4668a5b6fbe29c6e97857661317c68",
+    "fork": "e472bd02823db6aa77a381194686e842be126a678e8aa20dbce737e036ac1ed5"
+  },
+  "blocks": [
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.630105,
+          "stringify_page_integers": 7.907729000000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 88.788855,
+          "stringify_page_integers": 5.1390415
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 83.14666749999999,
+          "stringify_page_integers": 4.918646
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 88.53697749999999,
+          "stringify_page_integers": 8.064271
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 85.34385499999999,
+          "stringify_page_integers": 5.3280415
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 89.294375,
+          "stringify_page_integers": 7.8862915000000005
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.0727075,
+          "stringify_page_integers": 7.697854
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 87.9852075,
+          "stringify_page_integers": 5.28375
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.9367085,
+          "escape_page_inputs": 86.7903125
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.2225209999999995,
+          "escape_page_inputs": 86.22375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.127707999999999,
+          "escape_page_inputs": 87.52427
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.916792,
+          "escape_page_inputs": 88.36573
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.002021,
+          "escape_page_inputs": 85.2303125
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.411104499999999,
+          "escape_page_inputs": 89.04354
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.217520500000001,
+          "escape_page_inputs": 90.8359375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.0120625,
+          "escape_page_inputs": 99.3280225
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.85677,
+          "stringify_page_integers": 7.9730205
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.8770825,
+          "stringify_page_integers": 4.9746875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 85.2951025,
+          "stringify_page_integers": 4.9123125
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.52947999999999,
+          "stringify_page_integers": 8.584771
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.60989500000001,
+          "stringify_page_integers": 5.1532290000000005
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 88.665625,
+          "stringify_page_integers": 7.9305415
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 90.2396875,
+          "stringify_page_integers": 7.760854500000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 85.269375,
+          "stringify_page_integers": 5.3024375
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.2244165,
+          "escape_page_inputs": 90.6771875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.705521,
+          "escape_page_inputs": 86.8641675
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.292146,
+          "escape_page_inputs": 83.63573
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.164271,
+          "escape_page_inputs": 89.0436475
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.1090625,
+          "escape_page_inputs": 83.00698
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.9938335,
+          "escape_page_inputs": 86.689375
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.3178125,
+          "escape_page_inputs": 87.65896000000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.1002705,
+          "escape_page_inputs": 87.45
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 89.855625,
+          "stringify_page_integers": 7.971875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 86.7225,
+          "stringify_page_integers": 4.988395499999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.765625,
+          "stringify_page_integers": 5.2092915
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 89.948855,
+          "stringify_page_integers": 8.1431455
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.35739500000001,
+          "stringify_page_integers": 4.977770499999999
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 91.36375,
+          "stringify_page_integers": 8.3955625
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.04521000000001,
+          "stringify_page_integers": 7.784332999999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 83.7715625,
+          "stringify_page_integers": 5.0206665
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.962,
+          "escape_page_inputs": 88.7596875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.141625,
+          "escape_page_inputs": 85.0915625
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.0835,
+          "escape_page_inputs": 86.7395825
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.245145500000001,
+          "escape_page_inputs": 88.9085425
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.2309165,
+          "escape_page_inputs": 86.27427250000001
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.16925,
+          "escape_page_inputs": 88.39072999999999
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.234646000000001,
+          "escape_page_inputs": 91.05177250000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.2861665,
+          "escape_page_inputs": 84.7671875
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 89.91375,
+          "stringify_page_integers": 7.932375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 83.561875,
+          "stringify_page_integers": 4.9371670000000005
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 87.334895,
+          "stringify_page_integers": 5.4935415
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 91.87291499999999,
+          "stringify_page_integers": 7.9684585
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 88.11146000000001,
+          "stringify_page_integers": 5.293375
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 86.08823,
+          "stringify_page_integers": 7.891583499999999
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 89.66052250000001,
+          "stringify_page_integers": 8.057125
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.74052,
+          "stringify_page_integers": 5.067521
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.244958500000001,
+          "escape_page_inputs": 87.06396000000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.2893125,
+          "escape_page_inputs": 86.59427000000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.373708499999999,
+          "escape_page_inputs": 89.18198
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.446708500000002,
+          "escape_page_inputs": 86.093125
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.38475,
+          "escape_page_inputs": 87.0039575
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.020958,
+          "escape_page_inputs": 89.235
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.912167,
+          "escape_page_inputs": 87.21114750000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.2339579999999994,
+          "escape_page_inputs": 90.451875
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 91.1522925,
+          "stringify_page_integers": 8.1005625
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 92.16552,
+          "stringify_page_integers": 4.9266875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 83.3090625,
+          "stringify_page_integers": 5.43575
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 90.65896000000001,
+          "stringify_page_integers": 8.5391875
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.2315625,
+          "stringify_page_integers": 4.974646
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 87.25958250000001,
+          "stringify_page_integers": 7.592270999999999
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "escape_page_inputs": 86.4370825,
+          "stringify_page_integers": 7.8512295000000005
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "escape_page_inputs": 84.0340625,
+          "stringify_page_integers": 4.933396
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.9133125,
+          "escape_page_inputs": 85.47541749999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 4.975417,
+          "escape_page_inputs": 89.1291675
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.0720205,
+          "escape_page_inputs": 85.1034375
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 7.829146,
+          "escape_page_inputs": 88.1571875
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.3065204999999995,
+          "escape_page_inputs": 85.66125
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.153082999999999,
+          "escape_page_inputs": 88.554375
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "stringify_page_integers": 8.182583,
+          "escape_page_inputs": 89.681875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "stringify_page_integers": 5.3349375,
+          "escape_page_inputs": 86.505
+        }
+      }
+    ]
+  ]
+}

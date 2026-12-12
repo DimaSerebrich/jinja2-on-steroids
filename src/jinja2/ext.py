@@ -851,7 +851,13 @@ def babel_extract(
     source = fileobj.read().decode(options.get("encoding", "utf-8"))
     try:
         node = environment.parse(source)
-        tokens = list(environment.lex(environment.preprocess(source)))
+        tokens = []
+        # Custom extensions may preprocess or filter the stream differently
+        # on the extraction pass.
+        if comment_tags or any(
+            ext is not InternationalizationExtension for ext in extensions
+        ):
+            tokens = list(environment.lex(environment.preprocess(source)))
     except TemplateSyntaxError:
         if not silent:
             raise

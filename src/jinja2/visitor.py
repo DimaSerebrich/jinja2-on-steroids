@@ -3,6 +3,7 @@ meta introspection.
 """
 
 import typing as t
+from functools import lru_cache
 
 from .nodes import Node
 
@@ -11,6 +12,11 @@ if t.TYPE_CHECKING:
 
     class VisitCallable(te.Protocol):
         def __call__(self, node: Node, *args: t.Any, **kwargs: t.Any) -> t.Any: ...
+
+
+@lru_cache(maxsize=128)
+def _visitor_name(class_name: str) -> str:
+    return f"visit_{class_name}"
 
 
 class NodeVisitor:
@@ -30,7 +36,7 @@ class NodeVisitor:
         exists for this node.  In that case the generic visit function is
         used instead.
         """
-        return getattr(self, f"visit_{type(node).__name__}", None)
+        return getattr(self, _visitor_name(type(node).__name__), None)
 
     def visit(self, node: Node, *args: t.Any, **kwargs: t.Any) -> t.Any:
         """Visit a node."""

@@ -1,0 +1,469 @@
+{
+  "pages": 200,
+  "total_ms": 144.714718,
+  "functions": [
+    {
+      "function": "markupsafe/__init__.py:24 escape",
+      "calls": 80200,
+      "primitive": 80200,
+      "self_ms": 26.873805,
+      "cumulative_ms": 61.617417,
+      "callers": [
+        {
+          "function": "<template>:4 root",
+          "calls": 80200,
+          "self_ms": 26.873805,
+          "cumulative_ms": 61.617417
+        }
+      ]
+    },
+    {
+      "function": "<template>:4 root",
+      "calls": 221000,
+      "primitive": 221000,
+      "self_ms": 26.011215,
+      "cumulative_ms": 130.343971,
+      "callers": [
+        {
+          "function": "~:0 <method 'join' of 'str' objects>",
+          "calls": 221000,
+          "self_ms": 26.011215,
+          "cumulative_ms": 130.343971
+        }
+      ]
+    },
+    {
+      "function": "markupsafe/__init__.py:122 __new__",
+      "calls": 80200,
+      "primitive": 80200,
+      "self_ms": 17.348261,
+      "cumulative_ms": 28.057019000000004,
+      "callers": [
+        {
+          "function": "markupsafe/__init__.py:24 escape",
+          "calls": 80200,
+          "self_ms": 17.348261,
+          "cumulative_ms": 28.057019000000004
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.getattr>",
+      "calls": 100000,
+      "primitive": 100000,
+      "self_ms": 17.263967,
+      "cumulative_ms": 17.263967,
+      "callers": [
+        {
+          "function": "jinja2/environment.py:485 getattr",
+          "calls": 100000,
+          "self_ms": 17.263967,
+          "cumulative_ms": 17.263967
+        }
+      ]
+    },
+    {
+      "function": "jinja2/environment.py:485 getattr",
+      "calls": 100000,
+      "primitive": 100000,
+      "self_ms": 16.842909,
+      "cumulative_ms": 34.106876,
+      "callers": [
+        {
+          "function": "<template>:4 root",
+          "calls": 100000,
+          "self_ms": 16.842909,
+          "cumulative_ms": 34.106876
+        }
+      ]
+    },
+    {
+      "function": "~:0 <method 'join' of 'str' objects>",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 12.702316,
+      "cumulative_ms": 143.04628700000004,
+      "callers": [
+        {
+          "function": "jinja2/environment.py:1275 render",
+          "calls": 200,
+          "self_ms": 12.702316,
+          "cumulative_ms": 143.04628700000004
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method __new__ of type object>",
+      "calls": 80200,
+      "primitive": 80200,
+      "self_ms": 6.805446000000001,
+      "cumulative_ms": 6.805446000000001,
+      "callers": [
+        {
+          "function": "markupsafe/__init__.py:122 __new__",
+          "calls": 80200,
+          "self_ms": 6.805446000000001,
+          "cumulative_ms": 6.805446000000001
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.hasattr>",
+      "calls": 120400,
+      "primitive": 120400,
+      "self_ms": 5.975029000000001,
+      "cumulative_ms": 5.975029000000001,
+      "callers": [
+        {
+          "function": "markupsafe/__init__.py:24 escape",
+          "calls": 40200,
+          "self_ms": 2.0717170000000005,
+          "cumulative_ms": 2.0717170000000005
+        },
+        {
+          "function": "markupsafe/__init__.py:122 __new__",
+          "calls": 80200,
+          "self_ms": 3.9033120000000006,
+          "cumulative_ms": 3.9033120000000006
+        }
+      ]
+    },
+    {
+      "function": "jinja2/filters.py:1018 do_format",
+      "calls": 20000,
+      "primitive": 20000,
+      "self_ms": 5.427426,
+      "cumulative_ms": 8.570043000000002,
+      "callers": [
+        {
+          "function": "<template>:4 root",
+          "calls": 20000,
+          "self_ms": 5.427426,
+          "cumulative_ms": 8.570043000000002
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method markupsafe._speedups._escape_inner>",
+      "calls": 80200,
+      "primitive": 80200,
+      "self_ms": 4.614876000000001,
+      "cumulative_ms": 4.614876000000001,
+      "callers": [
+        {
+          "function": "markupsafe/__init__.py:24 escape",
+          "calls": 80200,
+          "self_ms": 4.614876000000001,
+          "cumulative_ms": 4.614876000000001
+        }
+      ]
+    },
+    {
+      "function": "markupsafe/__init__.py:64 soft_str",
+      "calls": 20000,
+      "primitive": 20000,
+      "self_ms": 2.180474,
+      "cumulative_ms": 3.1426170000000004,
+      "callers": [
+        {
+          "function": "jinja2/filters.py:1018 do_format",
+          "calls": 20000,
+          "self_ms": 2.180474,
+          "cumulative_ms": 3.1426170000000004
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.isinstance>",
+      "calls": 20000,
+      "primitive": 20000,
+      "self_ms": 0.9621430000000001,
+      "cumulative_ms": 0.9621430000000001,
+      "callers": [
+        {
+          "function": "markupsafe/__init__.py:64 soft_str",
+          "calls": 20000,
+          "self_ms": 0.9621430000000001,
+          "cumulative_ms": 0.9621430000000001
+        }
+      ]
+    },
+    {
+      "function": "jinja2/runtime.py:93 new_context",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.46275200000000005,
+      "cumulative_ms": 1.428179,
+      "callers": [
+        {
+          "function": "jinja2/environment.py:1375 new_context",
+          "calls": 200,
+          "self_ms": 0.46275200000000005,
+          "cumulative_ms": 1.428179
+        }
+      ]
+    },
+    {
+      "function": "Lib/collections/__init__.py:1078 __iter__",
+      "calls": 400,
+      "primitive": 400,
+      "self_ms": 0.22962600000000002,
+      "cumulative_ms": 0.25730000000000003,
+      "callers": [
+        {
+          "function": "<frozen _collections_abc>:858 __iter__",
+          "calls": 200,
+          "self_ms": 0.12338,
+          "cumulative_ms": 0.138049
+        },
+        {
+          "function": "jinja2/runtime.py:165 __init__",
+          "calls": 200,
+          "self_ms": 0.10624600000000001,
+          "cumulative_ms": 0.11925100000000001
+        }
+      ]
+    },
+    {
+      "function": "Lib/collections/__init__.py:1064 __getitem__",
+      "calls": 1200,
+      "primitive": 1200,
+      "self_ms": 0.21247800000000003,
+      "cumulative_ms": 0.21247800000000003,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:93 new_context",
+          "calls": 1200,
+          "self_ms": 0.21247800000000003,
+          "cumulative_ms": 0.21247800000000003
+        }
+      ]
+    },
+    {
+      "function": "jinja2/runtime.py:165 __init__",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.19906900000000002,
+      "cumulative_ms": 0.382963,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:93 new_context",
+          "calls": 200,
+          "self_ms": 0.19906900000000002,
+          "cumulative_ms": 0.382963
+        }
+      ]
+    },
+    {
+      "function": "<frozen _collections_abc>:858 __iter__",
+      "calls": 1400,
+      "primitive": 1400,
+      "self_ms": 0.11546000000000001,
+      "cumulative_ms": 0.25350900000000004,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:93 new_context",
+          "calls": 1400,
+          "self_ms": 0.11546000000000001,
+          "cumulative_ms": 0.25350900000000004
+        }
+      ]
+    },
+    {
+      "function": "jinja2/environment.py:1275 render",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.108293,
+      "cumulative_ms": 144.620426,
+      "callers": [
+        {
+          "function": "benchmarks/applications/jinja2/compare.py:36 render_compiled",
+          "calls": 200,
+          "self_ms": 0.108293,
+          "cumulative_ms": 144.620426
+        }
+      ]
+    },
+    {
+      "function": "benchmarks/applications/jinja2/compare.py:36 render_compiled",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.082792,
+      "cumulative_ms": 144.70321800000002,
+      "callers": []
+    },
+    {
+      "function": "<frozen _collections_abc>:807 keys",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.053814,
+      "cumulative_ms": 0.067627,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:93 new_context",
+          "calls": 200,
+          "self_ms": 0.053814,
+          "cumulative_ms": 0.067627
+        }
+      ]
+    },
+    {
+      "function": "jinja2/environment.py:1375 new_context",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.037667000000000006,
+      "cumulative_ms": 1.465846,
+      "callers": [
+        {
+          "function": "jinja2/environment.py:1275 render",
+          "calls": 200,
+          "self_ms": 0.037667000000000006,
+          "cumulative_ms": 1.465846
+        }
+      ]
+    },
+    {
+      "function": "jinja2/nodes.py:76 __init__",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.03259000000000001,
+      "cumulative_ms": 0.046045,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:165 __init__",
+          "calls": 200,
+          "self_ms": 0.03259000000000001,
+          "cumulative_ms": 0.046045
+        }
+      ]
+    },
+    {
+      "function": "Lib/collections/__init__.py:1090 __bool__",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.030083000000000002,
+      "cumulative_ms": 0.048850000000000005,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:93 new_context",
+          "calls": 200,
+          "self_ms": 0.030083000000000002,
+          "cumulative_ms": 0.048850000000000005
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.iter>",
+      "calls": 400,
+      "primitive": 400,
+      "self_ms": 0.027674000000000004,
+      "cumulative_ms": 0.027674000000000004,
+      "callers": [
+        {
+          "function": "Lib/collections/__init__.py:1078 __iter__",
+          "calls": 400,
+          "self_ms": 0.027674000000000004,
+          "cumulative_ms": 0.027674000000000004
+        }
+      ]
+    },
+    {
+      "function": "jinja2/runtime.py:229 resolve_or_missing",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.022387999999999998,
+      "cumulative_ms": 0.022387999999999998,
+      "callers": [
+        {
+          "function": "<template>:4 root",
+          "calls": 200,
+          "self_ms": 0.022387999999999998,
+          "cumulative_ms": 0.022387999999999998
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.any>",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.018767000000000002,
+      "cumulative_ms": 0.018767000000000002,
+      "callers": [
+        {
+          "function": "Lib/collections/__init__.py:1090 __bool__",
+          "calls": 200,
+          "self_ms": 0.018767000000000002,
+          "cumulative_ms": 0.018767000000000002
+        }
+      ]
+    },
+    {
+      "function": "~:0 <method 'items' of 'dict' objects>",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.018598,
+      "cumulative_ms": 0.018598,
+      "callers": [
+        {
+          "function": "jinja2/runtime.py:165 __init__",
+          "calls": 200,
+          "self_ms": 0.018598,
+          "cumulative_ms": 0.018598
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.len>",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.016032,
+      "cumulative_ms": 0.016032,
+      "callers": [
+        {
+          "function": "<template>:4 root",
+          "calls": 200,
+          "self_ms": 0.016032,
+          "cumulative_ms": 0.016032
+        }
+      ]
+    },
+    {
+      "function": "<frozen _collections_abc>:835 __init__",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.013813,
+      "cumulative_ms": 0.013813,
+      "callers": [
+        {
+          "function": "<frozen _collections_abc>:807 keys",
+          "calls": 200,
+          "self_ms": 0.013813,
+          "cumulative_ms": 0.013813
+        }
+      ]
+    },
+    {
+      "function": "~:0 <built-in method builtins.callable>",
+      "calls": 200,
+      "primitive": 200,
+      "self_ms": 0.013455,
+      "cumulative_ms": 0.013455,
+      "callers": [
+        {
+          "function": "jinja2/nodes.py:76 __init__",
+          "calls": 200,
+          "self_ms": 0.013455,
+          "cumulative_ms": 0.013455
+        }
+      ]
+    },
+    {
+      "function": "~:0 <method 'disable' of '_lsprof.Profiler' objects>",
+      "calls": 1,
+      "primitive": 1,
+      "self_ms": 0.0115,
+      "cumulative_ms": 0.0115,
+      "callers": []
+    }
+  ]
+}

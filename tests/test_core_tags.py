@@ -13,6 +13,16 @@ def env_trim():
 
 
 class TestForLoop:
+    @pytest.mark.parametrize("in_block", [False, True])
+    def test_simple_loop_needs_no_context_dict(self, env, in_block):
+        source = "{% for item in seq if item %}{{ item }}{% else %}empty{% endfor %}"
+        if in_block:
+            source = "{% block content %}" + source + "{% endblock %}"
+        assert "_loop_vars" not in env.compile(source, raw=True)
+        template = env.from_string(source)
+        assert template.render(seq=[0, 4]) == "4"
+        assert template.render(seq=[]) == "empty"
+
     def test_simple(self, env):
         tmpl = env.from_string("{% for item in seq %}{{ item }}{% endfor %}")
         assert tmpl.render(seq=list(range(10))) == "0123456789"

@@ -9,11 +9,49 @@ from jinja2 import nodes
 from jinja2 import pass_context
 from jinja2 import TemplateSyntaxError
 from jinja2.exceptions import TemplateAssertionError
+from jinja2.ext import babel_extract
 from jinja2.ext import Extension
 from jinja2.lexer import count_newlines
 from jinja2.lexer import Token
 
 importable_object = 23
+
+
+def test_rebind_extension_nodes_after_parsing():
+    other_env = Environment()
+    hidden = nodes.Const(42, environment=other_env)
+
+    class CustomTag(Extension):
+        tags = {"custom"}
+
+        def parse(self, parser):
+            next(parser.stream)
+            node = nodes.Output([]).set_lineno(1)
+            node.iter_child_nodes = lambda: iter([hidden])
+            return node
+
+    env = Environment(extensions=[CustomTag])
+    root = env.parse("{% custom %}")
+    assert root.environment is env
+    assert all(node.environment is env for node in root.find_all(nodes.Node))
+    assert hidden.environment is env
+
+
+def test_babel_custom_preprocess_without_comment_tags(monkeypatch):
+    calls = []
+
+    class CountingExtension(Extension):
+        def preprocess(self, source, name, filename=None):
+            calls.append(source)
+            return source
+
+    monkeypatch.setattr("jinja2.ext.import_string", lambda name: CountingExtension)
+    src = b"{{ gettext('hello') }}"
+    assert list(
+        babel_extract(BytesIO(src), ["gettext"], [], {"extensions": "count"})
+    ) == [(1, "gettext", "hello", [])]
+    assert len(calls) == 2
+
 
 _gettext_re = re.compile(r"_\((.*?)\)", re.DOTALL)
 

@@ -1,0 +1,50 @@
+from jinja2.runtime import LoopContext, Macro, Markup, Namespace, TemplateNotFound, TemplateReference, TemplateRuntimeError, Undefined, escape, identity, internalcode, markup_join, missing, str_join
+name = None
+
+def root(context, missing=missing, environment=environment):
+    resolve = context.resolve_or_missing
+    undefined = environment.undefined
+    concat = environment.concat
+    cond_expr_undefined = Undefined
+    if 0: yield None
+    l_0_orders = resolve('orders')
+    try:
+        t_1 = environment.filters['format']
+    except KeyError:
+        @internalcode
+        def t_1(*unused):
+            raise TemplateRuntimeError("No filter named 'format' found.")
+    try:
+        t_2 = environment.filters['length']
+    except KeyError:
+        @internalcode
+        def t_2(*unused):
+            raise TemplateRuntimeError("No filter named 'length' found.")
+    pass
+    yield '<!doctype html>\n<html lang="en">\n<title>Daily orders</title>\n<h1>Daily orders</h1>\n<table>\n  <thead><tr><th>Order</th><th>Customer</th><th>Status</th><th>Amount</th></tr></thead>\n  <tbody>\n  '
+    for l_1_order in (undefined(name='orders') if l_0_orders is missing else l_0_orders):
+        _loop_vars = {}
+        pass
+        yield '\n    <tr data-order="'
+        yield escape(environment.getattr(l_1_order, 'id'))
+        yield '">\n      <td>'
+        yield escape(environment.getattr(l_1_order, 'id'))
+        yield '</td><td>'
+        yield escape(environment.getattr(l_1_order, 'customer'))
+        yield '</td>\n      <td>'
+        if environment.getattr(l_1_order, 'paid'):
+            pass
+            yield 'Paid'
+        else:
+            pass
+            yield 'Pending'
+        yield '</td>\n      <td>'
+        yield escape(t_1('%.2f', (environment.getattr(l_1_order, 'cents') / 100)))
+        yield '</td>\n    </tr>\n  '
+    l_1_order = missing
+    yield '\n  </tbody>\n</table>\n<p>'
+    yield escape(t_2((undefined(name='orders') if l_0_orders is missing else l_0_orders)))
+    yield ' orders</p>\n</html>'
+
+blocks = {}
+debug_info = '8=25&9=29&10=31&11=35&12=42&17=46'

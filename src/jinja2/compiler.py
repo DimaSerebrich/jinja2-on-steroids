@@ -50,7 +50,7 @@ def optimizeconst(f: F) -> F:
         if self.optimizer is not None and not frame.eval_ctx.volatile:
             new_node = self.optimizer.visit(node, frame.eval_ctx)
 
-            if new_node != node:
+            if new_node is not node and new_node != node:
                 return self.visit(new_node, frame)
 
         return f(self, node, frame, **kwargs)
@@ -846,18 +846,20 @@ class CodeGenerator(NodeVisitor):
         # environment into a local name
         envenv = "" if self.defer_init else ", environment=environment"
 
-        # do we have an extends tag at all?  If not, we can save some
-        # overhead by just not processing any inheritance code.
-        have_extends = node.find(nodes.Extends) is not None
+        have_extends = False
+        imports = []
+        for child in node.find_all((nodes.Extends, nodes.Block, nodes.ImportedName)):
+            if isinstance(child, nodes.Block):
+                if child.name in self.blocks:
+                    self.fail(f"block {child.name!r} defined twice", child.lineno)
+                self.blocks[child.name] = child
+            elif isinstance(child, nodes.ImportedName):
+                imports.append(child)
+            else:
+                have_extends = True
 
-        # find all blocks
-        for block in node.find_all(nodes.Block):
-            if block.name in self.blocks:
-                self.fail(f"block {block.name!r} defined twice", block.lineno)
-            self.blocks[block.name] = block
-
-        # find all imports and import them
-        for import_ in node.find_all(nodes.ImportedName):
+        # Emit imports in discovery order after validating all blocks.
+        for import_ in imports:
             if import_.importname not in self.import_aliases:
                 imp = import_.importname
                 self.import_aliases[imp] = alias = self.temporary_identifier()
@@ -1181,8 +1183,6 @@ class CodeGenerator(NodeVisitor):
     def visit_For(self, node: nodes.For, frame: Frame) -> None:
         loop_frame = frame.inner()
         loop_frame.loop_frame = True
-        test_frame = frame.inner()
-        else_frame = frame.inner()
 
         # try to figure out if we have an extended loop.  An extended loop
         # is necessary if the loop is in recursive mode if the special loop
@@ -1191,7 +1191,10 @@ class CodeGenerator(NodeVisitor):
             node.recursive
             or "loop"
             in find_undeclared(node.iter_child_nodes(only=("body",)), ("loop",))
-            or any(block.scoped for block in node.find_all(nodes.Block))
+            or (
+                bool(self.blocks)
+                and any(block.scoped for block in node.find_all(nodes.Block))
+            )
         )
 
         loop_ref = None
@@ -1200,9 +1203,11 @@ class CodeGenerator(NodeVisitor):
 
         loop_frame.symbols.analyze_node(node, for_branch="body")
         if node.else_:
+            else_frame = frame.inner()
             else_frame.symbols.analyze_node(node, for_branch="else")
 
         if node.test:
+            test_frame = frame.inner()
             loop_filter_func = self.temporary_identifier()
             test_frame.symbols.analyze_node(node, for_branch="test")
             self.writeline(f"{self.func(loop_filter_func)}(fiter):", node.test)
@@ -1234,18 +1239,34 @@ class CodeGenerator(NodeVisitor):
             self.buffer(loop_frame)
 
             # Use the same buffer for the else frame
-            else_frame.buffer = loop_frame.buffer
+            if node.else_:
+                else_frame.buffer = loop_frame.buffer
 
         # make sure the loop variable is a special one and raise a template
         # assertion error if a loop tries to write to loop
         if extended_loop:
             self.writeline(f"{loop_ref} = missing")
 
-        for name in node.find_all(nodes.Name):
-            if name.ctx == "store" and name.name == "loop":
+        # Nested loops may share the generated _loop_vars local with an outer
+        # loop. Custom code generators may also use it directly.
+        needs_loop_vars = (
+            not (frame.toplevel or frame.block_frame) or type(self) is not CodeGenerator
+        )
+        for child in node.find_all(
+            (
+                nodes.Name,
+                nodes.Call,
+                nodes.Assign,
+                nodes.AssignBlock,
+                nodes.InternalName,
+            )
+        ):
+            if not isinstance(child, nodes.Name):
+                needs_loop_vars = True
+            elif child.ctx == "store" and child.name == "loop":
                 self.fail(
                     "Can't assign to special loop variable in for-loop target",
-                    name.lineno,
+                    child.lineno,
                 )
 
         if node.else_:
@@ -1280,7 +1301,8 @@ class CodeGenerator(NodeVisitor):
         self.indent()
         self.enter_frame(loop_frame)
 
-        self.writeline("_loop_vars = {}")
+        if needs_loop_vars:
+            self.writeline("_loop_vars = {}")
         self.blockvisit(node.body, loop_frame)
         if node.else_:
             self.writeline(f"{iteration_indicator} = 0")

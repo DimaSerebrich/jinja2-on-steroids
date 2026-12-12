@@ -1,0 +1,336 @@
+{
+  "render_compiled": {
+    "pages": 200,
+    "total_ms": 155.569,
+    "calls": 928601,
+    "top_20_by_self_time": [
+      {
+        "function": "escape",
+        "file": "__init__.py",
+        "line": 24,
+        "calls": 80200,
+        "self_ms": 28.631,
+        "cumulative_ms": 64.556
+      },
+      {
+        "function": "root",
+        "file": "<template>",
+        "line": 4,
+        "calls": 221000,
+        "self_ms": 27.259,
+        "cumulative_ms": 140.581
+      },
+      {
+        "function": "<built-in method builtins.getattr>",
+        "file": "~",
+        "line": 0,
+        "calls": 100000,
+        "self_ms": 22.429,
+        "cumulative_ms": 22.429
+      },
+      {
+        "function": "__new__",
+        "file": "__init__.py",
+        "line": 122,
+        "calls": 80200,
+        "self_ms": 18.039,
+        "cumulative_ms": 29.028
+      },
+      {
+        "function": "getattr",
+        "file": "environment.py",
+        "line": 485,
+        "calls": 100000,
+        "self_ms": 17.285,
+        "cumulative_ms": 39.715
+      },
+      {
+        "function": "<method 'join' of 'str' objects>",
+        "file": "~",
+        "line": 0,
+        "calls": 200,
+        "self_ms": 13.237,
+        "cumulative_ms": 153.817
+      },
+      {
+        "function": "<built-in method __new__ of type object>",
+        "file": "~",
+        "line": 0,
+        "calls": 80200,
+        "self_ms": 6.94,
+        "cumulative_ms": 6.94
+      },
+      {
+        "function": "<built-in method builtins.hasattr>",
+        "file": "~",
+        "line": 0,
+        "calls": 120400,
+        "self_ms": 6.181,
+        "cumulative_ms": 6.181
+      },
+      {
+        "function": "do_format",
+        "file": "filters.py",
+        "line": 1018,
+        "calls": 20000,
+        "self_ms": 5.731,
+        "cumulative_ms": 9.012
+      },
+      {
+        "function": "<built-in method markupsafe._speedups._escape_inner>",
+        "file": "~",
+        "line": 0,
+        "calls": 80200,
+        "self_ms": 4.765,
+        "cumulative_ms": 4.765
+      },
+      {
+        "function": "soft_str",
+        "file": "__init__.py",
+        "line": 64,
+        "calls": 20000,
+        "self_ms": 2.285,
+        "cumulative_ms": 3.281
+      },
+      {
+        "function": "<built-in method builtins.isinstance>",
+        "file": "~",
+        "line": 0,
+        "calls": 20000,
+        "self_ms": 0.996,
+        "cumulative_ms": 0.996
+      },
+      {
+        "function": "new_context",
+        "file": "runtime.py",
+        "line": 93,
+        "calls": 200,
+        "self_ms": 0.5,
+        "cumulative_ms": 1.498
+      },
+      {
+        "function": "__iter__",
+        "file": "__init__.py",
+        "line": 1078,
+        "calls": 400,
+        "self_ms": 0.246,
+        "cumulative_ms": 0.275
+      },
+      {
+        "function": "__getitem__",
+        "file": "__init__.py",
+        "line": 1064,
+        "calls": 1200,
+        "self_ms": 0.226,
+        "cumulative_ms": 0.226
+      },
+      {
+        "function": "__init__",
+        "file": "runtime.py",
+        "line": 165,
+        "calls": 200,
+        "self_ms": 0.182,
+        "cumulative_ms": 0.373
+      },
+      {
+        "function": "__iter__",
+        "file": "<frozen _collections_abc>",
+        "line": 858,
+        "calls": 1400,
+        "self_ms": 0.126,
+        "cumulative_ms": 0.275
+      },
+      {
+        "function": "render",
+        "file": "environment.py",
+        "line": 1275,
+        "calls": 200,
+        "self_ms": 0.116,
+        "cumulative_ms": 155.472
+      },
+      {
+        "function": "render_compiled",
+        "file": "compare.py",
+        "line": 34,
+        "calls": 200,
+        "self_ms": 0.087,
+        "cumulative_ms": 155.559
+      },
+      {
+        "function": "keys",
+        "file": "<frozen _collections_abc>",
+        "line": 807,
+        "calls": 200,
+        "self_ms": 0.058,
+        "cumulative_ms": 0.072
+      }
+    ]
+  },
+  "compile_and_render": {
+    "pages": 50,
+    "total_ms": 124.533,
+    "calls": 606157,
+    "top_20_by_self_time": [
+      {
+        "function": "<built-in method builtins.compile>",
+        "file": "~",
+        "line": 0,
+        "calls": 50,
+        "self_ms": 9.775,
+        "cumulative_ms": 9.775
+      },
+      {
+        "function": "iter_child_nodes",
+        "file": "nodes.py",
+        "line": 169,
+        "calls": 33000,
+        "self_ms": 9.521,
+        "cumulative_ms": 20.011
+      },
+      {
+        "function": "<built-in method builtins.getattr>",
+        "file": "~",
+        "line": 0,
+        "calls": 72700,
+        "self_ms": 8.932,
+        "cumulative_ms": 8.932
+      },
+      {
+        "function": "escape",
+        "file": "__init__.py",
+        "line": 24,
+        "calls": 20600,
+        "self_ms": 7.84,
+        "cumulative_ms": 17.764
+      },
+      {
+        "function": "<built-in method builtins.isinstance>",
+        "file": "~",
+        "line": 0,
+        "calls": 96200,
+        "self_ms": 6.459,
+        "cumulative_ms": 6.459
+      },
+      {
+        "function": "tokeniter",
+        "file": "lexer.py",
+        "line": 669,
+        "calls": 4550,
+        "self_ms": 5.577,
+        "cumulative_ms": 11.154
+      },
+      {
+        "function": "__new__",
+        "file": "__init__.py",
+        "line": 122,
+        "calls": 21150,
+        "self_ms": 5.216,
+        "cumulative_ms": 8.316
+      },
+      {
+        "function": "iter_fields",
+        "file": "nodes.py",
+        "line": 147,
+        "calls": 56450,
+        "self_ms": 5.082,
+        "cumulative_ms": 7.082
+      },
+      {
+        "function": "getattr",
+        "file": "environment.py",
+        "line": 485,
+        "calls": 25000,
+        "self_ms": 4.456,
+        "cumulative_ms": 10.126
+      },
+      {
+        "function": "find_all",
+        "file": "nodes.py",
+        "line": 195,
+        "calls": 9650,
+        "self_ms": 3.792,
+        "cumulative_ms": 14.736
+      },
+      {
+        "function": "<method 'join' of 'str' objects>",
+        "file": "~",
+        "line": 0,
+        "calls": 900,
+        "self_ms": 3.765,
+        "cumulative_ms": 40.71
+      },
+      {
+        "function": "visit",
+        "file": "visitor.py",
+        "line": 35,
+        "calls": 9450,
+        "self_ms": 3.73,
+        "cumulative_ms": 49.152
+      },
+      {
+        "function": "<method 'match' of 're.Pattern' objects>",
+        "file": "~",
+        "line": 0,
+        "calls": 13050,
+        "self_ms": 2.803,
+        "cumulative_ms": 2.803
+      },
+      {
+        "function": "generic_visit",
+        "file": "visitor.py",
+        "line": 44,
+        "calls": 5750,
+        "self_ms": 2.494,
+        "cumulative_ms": 13.699
+      },
+      {
+        "function": "<built-in method __new__ of type object>",
+        "file": "~",
+        "line": 0,
+        "calls": 24800,
+        "self_ms": 2.35,
+        "cumulative_ms": 2.35
+      },
+      {
+        "function": "__init__",
+        "file": "nodes.py",
+        "line": 129,
+        "calls": 2050,
+        "self_ms": 2.071,
+        "cumulative_ms": 3.261
+      },
+      {
+        "function": "wrap",
+        "file": "lexer.py",
+        "line": 615,
+        "calls": 3250,
+        "self_ms": 1.928,
+        "cumulative_ms": 14.42
+      },
+      {
+        "function": "get_visitor",
+        "file": "visitor.py",
+        "line": 28,
+        "calls": 9450,
+        "self_ms": 1.832,
+        "cumulative_ms": 3.061
+      },
+      {
+        "function": "<built-in method builtins.hasattr>",
+        "file": "~",
+        "line": 0,
+        "calls": 32050,
+        "self_ms": 1.683,
+        "cumulative_ms": 1.683
+      },
+      {
+        "function": "do_format",
+        "file": "filters.py",
+        "line": 1018,
+        "calls": 5000,
+        "self_ms": 1.529,
+        "cumulative_ms": 2.385
+      }
+    ]
+  }
+}

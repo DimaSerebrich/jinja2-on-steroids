@@ -831,6 +831,8 @@ class Environment:
         zip: t.Optional[str] = "deflated",
         log_function: t.Optional[t.Callable[[str], None]] = None,
         ignore_errors: bool = True,
+        *,
+        incremental_key: t.Optional[str] = None,
     ) -> None:
         """Finds all the templates the loader can find, compiles them
         and stores them in `target`.  If `zip` is `None`, instead of in a
@@ -841,6 +843,16 @@ class Environment:
         `extensions` and `filter_func` are passed to :meth:`list_templates`.
         Each template returned will be compiled to the target folder or
         zipfile.
+
+        With ``zip=None``, set ``incremental_key`` to reuse generated modules
+        across builds in the same directory. The cache is stored in
+        ``.jinja-build.sqlite3`` in the dedicated output directory.
+        The key identifies the application and other inputs to compilation:
+        change it when filters, extensions, policies or external data used at
+        compile time change, including a new build of the same Jinja version.
+        Source changes are detected automatically. Each changed module is
+        replaced atomically. Previously tracked modules are removed when
+        they are no longer selected.
 
         By default template compilation errors are ignored.  In case a
         log function is provided, errors are logged.  If you want template
@@ -858,6 +870,24 @@ class Environment:
 
         assert log_function is not None
         assert self.loader is not None, "No loader configured."
+
+        if incremental_key is not None:
+            if zip is not None:
+                raise ValueError(
+                    "incremental_key requires a directory target (zip=None)"
+                )
+            from ._module_cache import compile_directory
+
+            compile_directory(
+                self,
+                target,
+                extensions,
+                filter_func,
+                log_function,
+                ignore_errors,
+                incremental_key,
+            )
+            return
 
         def write_file(filename: str, data: str) -> None:
             if zip:
@@ -932,6 +962,12 @@ class Environment:
                 raise TypeError(
                     "either extensions or filter_func can be passed, but not both"
                 )
+
+            # Preserve the membership rules of custom collections and strings.
+            if type(extensions) in (list, tuple) and all(
+                type(ext) is str for ext in extensions
+            ):
+                extensions = frozenset(extensions)
 
             def filter_func(x: str) -> bool:
                 return "." in x and x.rsplit(".", 1)[1] in extensions

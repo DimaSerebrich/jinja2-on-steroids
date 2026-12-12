@@ -1,0 +1,627 @@
+{
+  "common": {
+    "html_sha256": "54643f006a2fd4b603134cc4110426c898895c853ca7b3635d0f80d68e8eb3c9",
+    "html_bytes": 13829,
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "accelerator": "_speedups.cpython-312-darwin.so"
+  },
+  "python": {
+    "upstream": "3.12.9 (main, Feb 12 2025, 15:09:19) [Clang 19.1.6 ]",
+    "fork": "3.12.9 (main, Feb 12 2025, 15:09:19) [Clang 19.1.6 ]"
+  },
+  "repeats": {
+    "compile_and_render": 40,
+    "render_compiled": 200
+  },
+  "executable_sha256": {
+    "upstream": "73ff8c656c0c0392d81428fca1069db4044d13bcac60da85fceb546e5b60cd5f",
+    "fork": "73ff8c656c0c0392d81428fca1069db4044d13bcac60da85fceb546e5b60cd5f"
+  },
+  "blocks": [
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 887.6260500000001,
+          "render_compiled": 235.501665
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 750.034375,
+          "render_compiled": 133.22625
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 750.270825,
+          "render_compiled": 135.9825
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 833.690625,
+          "render_compiled": 231.445625
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 909.041675,
+          "render_compiled": 140.63854
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 875.1791750000001,
+          "render_compiled": 227.122915
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 941.521875,
+          "render_compiled": 240.3625
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 775.725,
+          "render_compiled": 141.03104000000002
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 223.76125,
+          "compile_and_render": 910.847925
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 135.055,
+          "compile_and_render": 781.04165
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 173.20833,
+          "compile_and_render": 846.969775
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 237.22375,
+          "compile_and_render": 843.365625
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 138.24582999999998,
+          "compile_and_render": 819.729175
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 227.16583,
+          "compile_and_render": 856.31665
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 218.63833499999998,
+          "compile_and_render": 822.6073
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 135.21854000000002,
+          "compile_and_render": 742.371875
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 857.9604250000001,
+          "render_compiled": 228.806455
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 791.814575,
+          "render_compiled": 135.795
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 737.0448,
+          "render_compiled": 132.43167000000003
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 834.184375,
+          "render_compiled": 221.0975
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 752.3520749999999,
+          "render_compiled": 132.24417000000003
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 831.54375,
+          "render_compiled": 223.535415
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 839.777075,
+          "render_compiled": 221.499585
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 747.386475,
+          "render_compiled": 138.11875
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 219.83020499999998,
+          "compile_and_render": 857.2698
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 132.42646,
+          "compile_and_render": 737.484375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 133.89625,
+          "compile_and_render": 817.9208249999999
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 219.93292000000002,
+          "compile_and_render": 826.0239499999999
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 133.57916500000002,
+          "compile_and_render": 747.49375
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 222.72375,
+          "compile_and_render": 830.0551999999999
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 222.75207999999998,
+          "compile_and_render": 831.7176999999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 132.249165,
+          "compile_and_render": 750.00625
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 805.975,
+          "render_compiled": 228.045
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 724.79375,
+          "render_compiled": 131.807915
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 743.186475,
+          "render_compiled": 136.05625
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 842.8760500000001,
+          "render_compiled": 224.783545
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 750.5521,
+          "render_compiled": 135.87125
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 831.001025,
+          "render_compiled": 223.022915
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 833.4521,
+          "render_compiled": 223.51208
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 742.04375,
+          "render_compiled": 133.999375
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 214.388125,
+          "compile_and_render": 828.89375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 133.09270999999998,
+          "compile_and_render": 738.9145749999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 136.257915,
+          "compile_and_render": 745.01145
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 218.621665,
+          "compile_and_render": 825.8646
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 134.936665,
+          "compile_and_render": 742.055225
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 224.89021,
+          "compile_and_render": 861.38335
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 225.62604000000002,
+          "compile_and_render": 839.484375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 136.87625,
+          "compile_and_render": 805.9135500000001
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 949.0333499999999,
+          "render_compiled": 228.863125
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 770.476025,
+          "render_compiled": 136.29395499999998
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 784.38125,
+          "render_compiled": 135.714585
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 852.8145999999999,
+          "render_compiled": 229.641875
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 957.2166500000001,
+          "render_compiled": 139.359375
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 871.875,
+          "render_compiled": 225.697915
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 848.7323,
+          "render_compiled": 230.016875
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 752.328125,
+          "render_compiled": 135.85875
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 220.85771,
+          "compile_and_render": 833.8145999999999
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 133.9175,
+          "compile_and_render": 746.8916750000001
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 135.81292000000002,
+          "compile_and_render": 746.036475
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 227.9,
+          "compile_and_render": 863.4051999999999
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 134.67771,
+          "compile_and_render": 747.015625
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 217.34332999999998,
+          "compile_and_render": 832.01875
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 241.303335,
+          "compile_and_render": 882.95
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 132.437915,
+          "compile_and_render": 750.488525
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 839.1302,
+          "render_compiled": 224.814375
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 746.905225,
+          "render_compiled": 134.05354
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 734.160425,
+          "render_compiled": 134.33729
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 888.16665,
+          "render_compiled": 232.83479
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 764.404175,
+          "render_compiled": 134.11125
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 844.415625,
+          "render_compiled": 225.47020999999998
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "compile_and_render": 844.152075,
+          "render_compiled": 227.86625
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 741.4395999999999,
+          "render_compiled": 134.71979000000002
+        }
+      }
+    ],
+    [
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 220.009375,
+          "compile_and_render": 837.23335
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 139.80583,
+          "compile_and_render": 775.3396
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 136.841665,
+          "compile_and_render": 739.33335
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 213.6975,
+          "compile_and_render": 830.2010250000001
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 134.77875,
+          "compile_and_render": 760.52085
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 216.29375,
+          "compile_and_render": 860.571875
+        }
+      },
+      {
+        "build": "upstream",
+        "us": {
+          "render_compiled": 218.99854000000002,
+          "compile_and_render": 833.438525
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 134.8975,
+          "compile_and_render": 749.4510250000001
+        }
+      }
+    ]
+  ],
+  "jinja_environment_sha256": {
+    "upstream": "f6786b3fb0a1f8d6c65f4d30bf2af8cb2fae84d1ead8e09ceb48201ab9e2fdf9",
+    "fork": "90bd1c19a06e72becbabcd57e1f33144fbbdd316f8af52782fd375acd25ca7f1"
+  }
+}

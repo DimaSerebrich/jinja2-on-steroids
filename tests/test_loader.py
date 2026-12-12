@@ -19,6 +19,18 @@ from jinja2.loaders import split_template_path
 
 
 class TestLoaders:
+    def test_list_templates_custom_membership(self):
+        class Extensions(list):
+            def __contains__(self, value):
+                return super().__contains__(value.lower())
+
+        class ExtensionName(str):
+            __hash__ = None
+
+        env = Environment(loader=loaders.DictLoader({"a.HTML": "", "b.html": ""}))
+        assert env.list_templates(Extensions(["html"])) == ["a.HTML", "b.html"]
+        assert env.list_templates([ExtensionName("html")]) == ["b.html"]
+
     def test_dict_loader(self, dict_loader):
         env = Environment(loader=dict_loader)
         tmpl = env.get_template("justdict.html")

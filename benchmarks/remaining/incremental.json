@@ -1,0 +1,375 @@
+{
+  "python": "3.12.9 (main, Feb 12 2025, 15:09:19) [Clang 19.1.6 ]",
+  "markupsafe": "3.0.2",
+  "package_sha256": {
+    "baseline": "ba29b91c158a69e664e6f67fe5ede8ffec88df37881ee6958d05ab8871129ad7",
+    "candidate": "ba29b91c158a69e664e6f67fe5ede8ffec88df37881ee6958d05ab8871129ad7"
+  },
+  "groups": {
+    "directory": {
+      "blocks": [
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 56570.75,
+              "unchanged": 47756.75,
+              "one_edit": 52444.5
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93814.292,
+              "unchanged": 29720.5,
+              "one_edit": 29463.667
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93405.75,
+              "unchanged": 28882.292,
+              "one_edit": 28302.417
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60143.708,
+              "unchanged": 51812.583,
+              "one_edit": 59675.5
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60632.042,
+              "unchanged": 54624.417,
+              "one_edit": 53184.792
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93060.417,
+              "unchanged": 30033.875,
+              "one_edit": 29533.708
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 96140.792,
+              "unchanged": 29403.625,
+              "one_edit": 31290.958
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59976.375,
+              "unchanged": 49726.417,
+              "one_edit": 55705.583
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 61055.917,
+              "unchanged": 50961.792,
+              "one_edit": 50995.667
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93663.958,
+              "unchanged": 29872.958,
+              "one_edit": 32271.708
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 100299.834,
+              "unchanged": 30141.583,
+              "one_edit": 31160.708
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59907.417,
+              "unchanged": 55282.625,
+              "one_edit": 68452.25
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 65954.541,
+              "unchanged": 56087.0,
+              "one_edit": 56812.833
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 105978.958,
+              "unchanged": 37150.167,
+              "one_edit": 36326.583
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 98473.417,
+              "unchanged": 29958.958,
+              "one_edit": 31774.417
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 58602.75,
+              "unchanged": 58078.5,
+              "one_edit": 68357.5
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60174.5,
+              "unchanged": 52685.0,
+              "one_edit": 51276.791
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 92453.458,
+              "unchanged": 28874.916,
+              "one_edit": 28915.166
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 92299.959,
+              "unchanged": 29264.375,
+              "one_edit": 29379.167
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59789.416,
+              "unchanged": 51566.417,
+              "one_edit": 51202.584
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59818.709,
+              "unchanged": 51700.625,
+              "one_edit": 51457.166
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 92633.375,
+              "unchanged": 29875.125,
+              "one_edit": 29190.417
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 95913.708,
+              "unchanged": 29954.042,
+              "one_edit": 30053.459
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59832.208,
+              "unchanged": 119665.166,
+              "one_edit": 51763.5
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59082.667,
+              "unchanged": 52230.375,
+              "one_edit": 51498.041
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 92109.458,
+              "unchanged": 29590.541,
+              "one_edit": 29869.625
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 94072.958,
+              "unchanged": 29750.25,
+              "one_edit": 29548.958
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60086.375,
+              "unchanged": 50833.916,
+              "one_edit": 52162.833
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60813.167,
+              "unchanged": 52173.5,
+              "one_edit": 51168.0
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93540.208,
+              "unchanged": 29534.917,
+              "one_edit": 29519.959
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 91224.083,
+              "unchanged": 29291.583,
+              "one_edit": 29176.292
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59743.541,
+              "unchanged": 51669.917,
+              "one_edit": 51695.125
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60938.334,
+              "unchanged": 51998.708,
+              "one_edit": 51395.542
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 93059.792,
+              "unchanged": 29668.541,
+              "one_edit": 30442.875
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 99937.041,
+              "unchanged": 30473.417,
+              "one_edit": 31865.875
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 61116.333,
+              "unchanged": 52910.208,
+              "one_edit": 51619.916
+            }
+          }
+        ],
+        [
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 60322.459,
+              "unchanged": 54448.625,
+              "one_edit": 62824.083
+            }
+          },
+          {
+            "build": "fork",
+            "us": {
+              "clean": 94426.792,
+              "unchanged": 30308.542,
+              "one_edit": 30763.292
+            }
+          }
+        ],
+        [
+          {
+            "build": "fork",
+            "us": {
+              "clean": 165555.0,
+              "unchanged": 33176.541,
+              "one_edit": 31088.458
+            }
+          },
+          {
+            "build": "baseline",
+            "us": {
+              "clean": 59206.209,
+              "unchanged": 53593.583,
+              "one_edit": 51736.583
+            }
+          }
+        ]
+      ],
+      "result_sha256": "83cee1d6c7a23271ef2edfaaa2dd2b3e4cb5103e39b2ccd646ecdd3b8addd37b"
+    }
+  }
+}

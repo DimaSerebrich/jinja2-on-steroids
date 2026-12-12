@@ -125,16 +125,18 @@ def consume(iterable: t.Iterable[t.Any]) -> None:
 
 
 def clear_caches() -> None:
-    """Jinja keeps internal caches for environments and lexers.  These are
+    """Jinja keeps internal caches for environments, lexers and visitor names. These are
     used so that Jinja doesn't have to recreate environments and lexers all
     the time.  Normally you don't have to care about that but if you are
     measuring memory consumption you may want to clean the caches.
     """
     from .environment import get_spontaneous_environment
     from .lexer import _lexer_cache
+    from .visitor import _visitor_name
 
     get_spontaneous_environment.cache_clear()
     _lexer_cache.clear()
+    _visitor_name.cache_clear()
 
 
 def import_string(import_name: str, silent: bool = False) -> t.Any:

@@ -680,12 +680,13 @@ class Lexer:
             Only ``\\n``, ``\\r\\n`` and ``\\r`` are treated as line
             breaks.
         """
-        lines = newline_re.split(source)[::2]
+        # Normalize CRLF before lone CR. Treat str subclasses as plain text.
+        if type(source) is not str or "\r" in source:
+            source = str.replace(source, "\r\n", "\n").replace("\r", "\n")
 
-        if not self.keep_trailing_newline and lines[-1] == "":
-            del lines[-1]
+        if not self.keep_trailing_newline and source.endswith("\n"):
+            source = source[:-1]
 
-        source = "\n".join(lines)
         pos = 0
         lineno = 1
         stack = ["root"]

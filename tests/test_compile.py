@@ -1,11 +1,41 @@
 import os
 import re
+from copy import copy
+from io import StringIO
 
 import pytest
 
+from jinja2 import nodes
+from jinja2 import TemplateAssertionError
 from jinja2 import UndefinedError
+from jinja2.compiler import generate
 from jinja2.environment import Environment
 from jinja2.loaders import DictLoader
+from jinja2.optimizer import Optimizer
+
+
+def test_duplicate_block_checked_before_emitting_imports():
+    env = Environment()
+    tree = env.parse("{% block title %}{% endblock %}\n{% block title %}{% endblock %}")
+    tree.body.insert(0, nodes.ExprStmt(nodes.ImportedName("math")).set_lineno(1))
+    stream = StringIO()
+
+    with pytest.raises(
+        TemplateAssertionError, match="block 'title' defined twice"
+    ) as exc:
+        generate(tree, env, "page", "page.html", stream=stream)
+
+    assert exc.value.lineno == 2
+    assert "import math" not in stream.getvalue()
+
+
+def test_optimizeconst_accepts_equal_replacement(env, monkeypatch):
+    def copy_getattr(self, node, eval_ctx):
+        return copy(node)
+
+    monkeypatch.setattr(Optimizer, "visit_Getattr", copy_getattr, raising=False)
+    template = env.from_string("{{ item.name }}")
+    assert template.render(item={"name": "example"}) == "example"
 
 
 def test_filters_deterministic(tmp_path):

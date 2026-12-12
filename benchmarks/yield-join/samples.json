@@ -1,0 +1,2182 @@
+{
+  "common": {
+    "html_sha256": "54643f006a2fd4b603134cc4110426c898895c853ca7b3635d0f80d68e8eb3c9",
+    "html_bytes": 13829,
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "accelerator": "_speedups.cpython-315-darwin.so",
+    "chunks": 1104,
+    "types": {
+      "Markup": 401,
+      "str": 703
+    }
+  },
+  "blocks": [
+    [
+      [
+        "baseline",
+        {
+          "compile_and_render": 938.552075,
+          "render_compiled": 243.39646,
+          "drain_tuple": 1.178449997678399,
+          "drain_replay": 13.00608302699402,
+          "join_tuple": 4.53044466363887,
+          "join_replay": 20.005363767268136
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 964.4760500000001,
+          "render_compiled": 246.565415,
+          "drain_tuple": 1.1545500019565225,
+          "drain_replay": 12.054583989083767,
+          "join_tuple": 4.452083337431152,
+          "join_replay": 18.812500056810677
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 979.809375,
+          "render_compiled": 247.50417000000002,
+          "drain_tuple": 1.1721831979230046,
+          "drain_replay": 12.845749966800213,
+          "join_tuple": 3.571694678006073,
+          "join_replay": 18.781562539516017
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 970.15,
+          "render_compiled": 245.870415,
+          "drain_tuple": 1.2473499868065119,
+          "drain_replay": 12.382041953969747,
+          "join_tuple": 3.694083347606162,
+          "join_replay": 18.85015626612585
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 965.51875,
+          "render_compiled": 252.99479,
+          "drain_tuple": 1.2269331840798259,
+          "drain_replay": 12.911916011944413,
+          "join_tuple": 3.6966666424026093,
+          "join_replay": 18.539166267146356
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 972.317725,
+          "render_compiled": 244.648545,
+          "drain_tuple": 1.220933604054153,
+          "drain_replay": 12.67349999397993,
+          "join_tuple": 3.655250029017528,
+          "join_replay": 19.576823760871775
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 968.997925,
+          "render_compiled": 460.725625,
+          "drain_tuple": 1.8020831979811192,
+          "drain_replay": 12.452666007447988,
+          "join_tuple": 4.335833364166319,
+          "join_replay": 19.442291231825948
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1101.1948,
+          "render_compiled": 301.967915,
+          "drain_tuple": 1.4386000111699104,
+          "drain_replay": 73.75491701532155,
+          "join_tuple": 5.053944032018383,
+          "join_replay": 24.607291270513088
+        }
+      ]
+    ],
+    [
+      [
+        "baseline",
+        {
+          "compile_and_render": 1017.348975,
+          "render_compiled": 302.163335,
+          "drain_tuple": 1.3505663955584168,
+          "drain_replay": 13.510624994523823,
+          "join_tuple": 4.811722009132306,
+          "join_replay": 20.720624961541034
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1000.43125,
+          "render_compiled": 255.658955,
+          "drain_tuple": 1.1855500051751733,
+          "drain_replay": 12.29333400260657,
+          "join_tuple": 4.509888666992386,
+          "join_replay": 19.774739994318224
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 960.625,
+          "render_compiled": 251.55625,
+          "drain_tuple": 1.2169332010671496,
+          "drain_replay": 12.31949997600168,
+          "join_tuple": 4.201972663092117,
+          "join_replay": 19.23062496643979
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 989.8125,
+          "render_compiled": 247.935415,
+          "drain_tuple": 1.2214335845783353,
+          "drain_replay": 12.741292011924088,
+          "join_tuple": 4.044222645461559,
+          "join_replay": 19.162812459398992
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 980.45,
+          "render_compiled": 249.741875,
+          "drain_tuple": 1.210833596996963,
+          "drain_replay": 12.705624976661056,
+          "join_tuple": 3.86850000359118,
+          "join_replay": 19.199427479179576
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 980.033325,
+          "render_compiled": 256.1525,
+          "drain_tuple": 1.1976168025285006,
+          "drain_replay": 12.422499945387244,
+          "join_tuple": 4.0351666587715345,
+          "join_replay": 18.839843760360964
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 986.90625,
+          "render_compiled": 255.36583,
+          "drain_tuple": 1.9701664103195071,
+          "drain_replay": 12.502625002525747,
+          "join_tuple": 4.806305320623021,
+          "join_replay": 19.57427004526835
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1004.6875,
+          "render_compiled": 257.57042,
+          "drain_tuple": 1.268033217638731,
+          "drain_replay": 13.428166043013334,
+          "join_tuple": 4.478389358458419,
+          "join_replay": 20.449218718567863
+        }
+      ]
+    ],
+    [
+      [
+        "baseline",
+        {
+          "render_compiled": 253.96020499999997,
+          "compile_and_render": 981.805225,
+          "join_replay": 20.26406247750856,
+          "join_tuple": 4.408193985000253,
+          "drain_replay": 13.263333006761968,
+          "drain_tuple": 1.2428168207406998
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 248.723125,
+          "compile_and_render": 969.1708249999999,
+          "join_replay": 19.481249983073212,
+          "join_tuple": 3.694528015330434,
+          "drain_replay": 13.115957961417735,
+          "drain_tuple": 1.1904336046427488
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 252.45333,
+          "compile_and_render": 990.5802,
+          "join_replay": 19.5763537340099,
+          "join_tuple": 4.645027336664498,
+          "drain_replay": 12.29762501316145,
+          "drain_tuple": 1.2527335900813341
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 254.09,
+          "compile_and_render": 1005.996875,
+          "join_replay": 18.413802536088042,
+          "join_tuple": 3.726693995607396,
+          "drain_replay": 12.411958014126867,
+          "drain_tuple": 1.222899998538196
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 249.571665,
+          "compile_and_render": 964.6739749999999,
+          "join_replay": 18.836613817256875,
+          "join_tuple": 4.005833334910373,
+          "drain_replay": 12.626832991372794,
+          "drain_tuple": 1.2163500068709254
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 253.01770499999998,
+          "compile_and_render": 988.709375,
+          "join_replay": 19.37609376909677,
+          "join_tuple": 4.484694683924317,
+          "drain_replay": 12.14041601633653,
+          "drain_tuple": 1.250483188778162
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 257.034375,
+          "compile_and_render": 1021.716675,
+          "join_replay": 19.752395019168034,
+          "join_tuple": 3.9110553140441575,
+          "drain_replay": 13.147416000720114,
+          "drain_tuple": 1.2423831969499588
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 253.57666500000002,
+          "compile_and_render": 990.840625,
+          "join_replay": 20.543593709589913,
+          "join_tuple": 4.350028000771999,
+          "drain_replay": 13.269708026200533,
+          "drain_tuple": 1.3274168130010366
+        }
+      ]
+    ],
+    [
+      [
+        "baseline",
+        {
+          "render_compiled": 259.543125,
+          "compile_and_render": 1002.446875,
+          "join_replay": 20.795730015379377,
+          "join_tuple": 4.557694696510832,
+          "drain_replay": 13.235457998234779,
+          "drain_tuple": 1.2178000062704086
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 297.8925,
+          "compile_and_render": 1110.5478999999998,
+          "join_replay": 19.830052478937432,
+          "join_tuple": 3.8954446790739894,
+          "drain_replay": 13.147749996278435,
+          "drain_tuple": 1.2663668021559715
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 255.91895499999998,
+          "compile_and_render": 1036.475,
+          "join_replay": 19.241822519688867,
+          "join_tuple": 3.955110674723983,
+          "drain_replay": 12.57220801198855,
+          "drain_tuple": 1.276549999602139
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 252.763125,
+          "compile_and_render": 1002.69895,
+          "join_replay": 19.517761247698218,
+          "join_tuple": 4.676389313923816,
+          "drain_replay": 12.57241703569889,
+          "drain_tuple": 1.228000014089048
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 254.390625,
+          "compile_and_render": 1010.8739499999999,
+          "join_replay": 21.53906250896398,
+          "join_tuple": 5.290333336840074,
+          "drain_replay": 12.861291994340718,
+          "drain_tuple": 1.237150002270937
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 250.915415,
+          "compile_and_render": 1001.3073,
+          "join_replay": 19.037396195926704,
+          "join_tuple": 3.980527981184423,
+          "drain_replay": 12.655875005293638,
+          "drain_tuple": 1.2206000043079257
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 256.40292,
+          "compile_and_render": 998.9573,
+          "join_replay": 19.440208779997192,
+          "join_tuple": 3.9482219920804105,
+          "drain_replay": 13.096792041324079,
+          "drain_tuple": 1.2366667855530977
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 249.666875,
+          "compile_and_render": 985.746875,
+          "join_replay": 20.38703125435859,
+          "join_tuple": 4.7784720081835985,
+          "drain_replay": 13.217291969340295,
+          "drain_tuple": 2.0059332018718123
+        }
+      ]
+    ],
+    [
+      [
+        "baseline",
+        {
+          "compile_and_render": 987.575,
+          "render_compiled": 254.90292000000002,
+          "drain_tuple": 1.2366835959255695,
+          "drain_replay": 13.113500026520342,
+          "join_tuple": 4.622444005993505,
+          "join_replay": 20.42328123934567
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1000.13125,
+          "render_compiled": 251.95604500000002,
+          "drain_tuple": 1.2277832021936774,
+          "drain_replay": 12.70008401479572,
+          "join_tuple": 4.314333316870034,
+          "join_replay": 19.035730001633056
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 990.9323,
+          "render_compiled": 249.83875,
+          "drain_tuple": 1.3735499931499362,
+          "drain_replay": 12.5488750054501,
+          "join_tuple": 4.576333332806826,
+          "join_replay": 19.843958725687116
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1004.404175,
+          "render_compiled": 254.596875,
+          "drain_tuple": 1.244433200918138,
+          "drain_replay": 13.239958032499999,
+          "join_tuple": 3.9350553415715694,
+          "join_replay": 19.94515630940441
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1038.4646,
+          "render_compiled": 256.19146,
+          "drain_tuple": 1.2423668056726456,
+          "drain_replay": 13.101916993036866,
+          "join_tuple": 3.6472773257022104,
+          "join_replay": 19.732604996534064
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1035.021875,
+          "render_compiled": 260.30625,
+          "drain_tuple": 1.300283195450902,
+          "drain_replay": 12.301666021812707,
+          "join_tuple": 4.598722017059724,
+          "join_replay": 19.32296872837469
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 988.728125,
+          "render_compiled": 253.12625,
+          "drain_tuple": 1.2689499882981181,
+          "drain_replay": 12.376416008919477,
+          "join_tuple": 3.8907499983906746,
+          "join_replay": 19.07192745420616
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 995.58125,
+          "render_compiled": 251.057085,
+          "drain_tuple": 1.2280663941055536,
+          "drain_replay": 13.202417001593858,
+          "join_tuple": 4.42961067892611,
+          "join_replay": 20.531197515083477
+        }
+      ]
+    ],
+    [
+      [
+        "baseline",
+        {
+          "compile_and_render": 987.2885500000001,
+          "render_compiled": 252.82021,
+          "drain_tuple": 1.2273999862372875,
+          "drain_replay": 12.946292001288384,
+          "join_tuple": 4.665361368097365,
+          "join_replay": 20.28072878601961
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1032.3260500000001,
+          "render_compiled": 258.983125,
+          "drain_tuple": 1.245466386899352,
+          "drain_replay": 12.494041991885751,
+          "join_tuple": 4.100083334681888,
+          "join_replay": 18.654322484508157
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1012.583325,
+          "render_compiled": 261.27625,
+          "drain_tuple": 1.3364499900490046,
+          "drain_replay": 12.867832963820547,
+          "join_tuple": 4.009083340254922,
+          "join_replay": 19.44994874065742
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 995.43125,
+          "render_compiled": 256.09896,
+          "drain_tuple": 1.6897168010473251,
+          "drain_replay": 12.237875023856759,
+          "join_tuple": 4.391611320897937,
+          "join_replay": 19.189270024071448
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1016.175,
+          "render_compiled": 259.832705,
+          "drain_tuple": 1.2700335821136832,
+          "drain_replay": 12.520959018729627,
+          "join_tuple": 4.549805346565942,
+          "join_replay": 19.696457457030192
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1203.8448,
+          "render_compiled": 263.04667,
+          "drain_tuple": 1.367616793140769,
+          "drain_replay": 13.063209014944732,
+          "join_tuple": 3.8094446839143834,
+          "join_replay": 19.70796874957159
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1012.0791750000001,
+          "render_compiled": 258.7375,
+          "drain_tuple": 1.992899994365871,
+          "drain_replay": 13.045833038631827,
+          "join_tuple": 3.7596666564544043,
+          "join_replay": 19.18349000334274
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1254.303125,
+          "render_compiled": 270.183545,
+          "drain_tuple": 1.4578331960365176,
+          "drain_replay": 13.32775002811104,
+          "join_tuple": 4.6035553483913345,
+          "join_replay": 21.165521247894503
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "render_compiled": 264.050415,
+          "compile_and_render": 1024.671875,
+          "join_replay": 19.59984379936941,
+          "join_tuple": 4.714416689239442,
+          "drain_replay": 12.396875012200326,
+          "drain_tuple": 1.2669167947024107
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 257.38417000000004,
+          "compile_and_render": 1038.2104,
+          "join_replay": 20.952707491233014,
+          "join_tuple": 4.629638666907947,
+          "drain_replay": 13.630500005092472,
+          "drain_tuple": 1.2734999880194664
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 252.005625,
+          "compile_and_render": 1013.2948,
+          "join_replay": 19.807656208286062,
+          "join_tuple": 3.9815553463995457,
+          "drain_replay": 13.16608302295208,
+          "drain_tuple": 1.264783600345254
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 258.85625,
+          "compile_and_render": 994.93125,
+          "join_replay": 19.164583791280165,
+          "join_tuple": 3.9096386559928455,
+          "drain_replay": 12.421959021594375,
+          "drain_tuple": 1.2729835929349065
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 250.959165,
+          "compile_and_render": 1011.7448,
+          "join_replay": 19.278593754279427,
+          "join_tuple": 3.940388676710427,
+          "drain_replay": 12.952791003044695,
+          "drain_tuple": 1.2475664028897882
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 255.09582999999998,
+          "compile_and_render": 1027.551025,
+          "join_replay": 19.647865046863444,
+          "join_tuple": 3.897499991580844,
+          "drain_replay": 12.837290996685624,
+          "drain_tuple": 1.2326000025495887
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 258.922085,
+          "compile_and_render": 1013.4,
+          "join_replay": 20.620625000447035,
+          "join_tuple": 4.63336065877229,
+          "drain_replay": 13.141541974619031,
+          "drain_tuple": 1.2650167802348733
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 255.57854,
+          "compile_and_render": 998.234375,
+          "join_replay": 19.722343786270358,
+          "join_tuple": 4.505110671743751,
+          "drain_replay": 12.056750012561679,
+          "drain_tuple": 1.2338500004261732
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "render_compiled": 258.770205,
+          "compile_and_render": 1013.9323,
+          "join_replay": 19.617447469499893,
+          "join_tuple": 4.395611312550803,
+          "drain_replay": 12.204084021504968,
+          "drain_tuple": 1.233333582058549
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 256.71583499999997,
+          "compile_and_render": 994.6427,
+          "join_replay": 20.534374998533167,
+          "join_tuple": 4.955778014846146,
+          "drain_replay": 13.266750029288232,
+          "drain_tuple": 1.219499995931983
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 259.37145499999997,
+          "compile_and_render": 989.130225,
+          "join_replay": 19.243072529206984,
+          "join_tuple": 4.012027367328604,
+          "drain_replay": 13.139249989762902,
+          "drain_tuple": 1.2255163863301277
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 261.358335,
+          "compile_and_render": 1005.2510500000001,
+          "join_replay": 19.652292467071675,
+          "join_tuple": 3.8091386668384075,
+          "drain_replay": 12.928791984450072,
+          "drain_tuple": 1.256466400809586
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 247.678125,
+          "compile_and_render": 980.34895,
+          "join_replay": 19.950261194026098,
+          "join_tuple": 4.025250013607244,
+          "drain_replay": 13.144415977876633,
+          "drain_tuple": 1.2189168017357588
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 252.94125,
+          "compile_and_render": 992.61665,
+          "join_replay": 18.702187517192215,
+          "join_tuple": 3.9125833039482436,
+          "drain_replay": 12.239874980878085,
+          "drain_tuple": 1.209750003181398
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 296.67729499999996,
+          "compile_and_render": 1094.7010249999998,
+          "join_replay": 20.448490031412803,
+          "join_tuple": 4.4652500267451005,
+          "drain_replay": 13.50212498800829,
+          "drain_tuple": 1.2562500080093741
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 255.321665,
+          "compile_and_render": 990.667725,
+          "join_replay": 19.457292510196567,
+          "join_tuple": 4.509083305795987,
+          "drain_replay": 12.530833017081022,
+          "drain_tuple": 1.2440499849617481
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "compile_and_render": 1025.896875,
+          "render_compiled": 261.170205,
+          "drain_tuple": 1.289083599112928,
+          "drain_replay": 12.186957988888025,
+          "join_tuple": 4.736083326861262,
+          "join_replay": 19.716614988283254
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1007.309375,
+          "render_compiled": 257.915835,
+          "drain_tuple": 1.2450168142095208,
+          "drain_replay": 13.404208002611995,
+          "join_tuple": 3.9905000012367964,
+          "join_replay": 19.698125033755787
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1033.9583499999999,
+          "render_compiled": 257.90833499999997,
+          "drain_tuple": 1.2325335992500186,
+          "drain_replay": 13.211207988206297,
+          "join_tuple": 4.523138670871655,
+          "join_replay": 20.627968769986182
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1010.896875,
+          "render_compiled": 255.97104000000002,
+          "drain_tuple": 1.5775500098243356,
+          "drain_replay": 12.070583004970104,
+          "join_tuple": 3.669722005724907,
+          "join_replay": 18.67791623226367
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1013.246875,
+          "render_compiled": 254.985625,
+          "drain_tuple": 1.2314336141571403,
+          "drain_replay": 12.74737500352785,
+          "join_tuple": 4.003860638476908,
+          "join_replay": 19.370781228644773
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 997.971875,
+          "render_compiled": 254.79645499999998,
+          "drain_tuple": 1.2100667925551534,
+          "drain_replay": 13.060708995908499,
+          "join_tuple": 4.614138665298621,
+          "join_replay": 20.173697485006414
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 990.055225,
+          "render_compiled": 259.7175,
+          "drain_tuple": 1.7828664043918252,
+          "drain_replay": 13.11054197140038,
+          "join_tuple": 3.919944011916717,
+          "join_replay": 19.454323773970827
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 990.658325,
+          "render_compiled": 259.34542,
+          "drain_tuple": 1.2533831875771284,
+          "drain_replay": 12.556415982544422,
+          "join_tuple": 4.612860696700712,
+          "join_replay": 20.047552534379065
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "compile_and_render": 1003.9291750000001,
+          "render_compiled": 258.67,
+          "drain_tuple": 1.2767167994752526,
+          "drain_replay": 12.464957952033728,
+          "join_tuple": 4.687583306804299,
+          "join_replay": 19.777187480940484
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1051.2021000000002,
+          "render_compiled": 271.954165,
+          "drain_tuple": 1.867966796271503,
+          "drain_replay": 18.84679199429229,
+          "join_tuple": 4.125805338844657,
+          "join_replay": 20.535417497740127
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1002.69895,
+          "render_compiled": 254.660835,
+          "drain_tuple": 1.2615335872396827,
+          "drain_replay": 12.991958996281028,
+          "join_tuple": 4.127805354073644,
+          "join_replay": 18.867031249101274
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1036.080225,
+          "render_compiled": 263.139375,
+          "drain_tuple": 1.2171332025900483,
+          "drain_replay": 13.279374979902059,
+          "join_tuple": 4.575806010204057,
+          "join_replay": 21.10916750098113
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1088.753125,
+          "render_compiled": 277.88375,
+          "drain_tuple": 1.264516799710691,
+          "drain_replay": 13.303042040206492,
+          "join_tuple": 4.630639334209263,
+          "join_replay": 20.64708372927271
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1004.002075,
+          "render_compiled": 260.369375,
+          "drain_tuple": 1.264133583754301,
+          "drain_replay": 12.920458044391125,
+          "join_tuple": 4.024583303059141,
+          "join_replay": 19.947499968111515
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1137.775,
+          "render_compiled": 271.472295,
+          "drain_tuple": 1.2464331928640604,
+          "drain_replay": 13.766124960966408,
+          "join_tuple": 4.203471976021926,
+          "join_replay": 20.745416259160265
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1219.9375,
+          "render_compiled": 269.48166499999996,
+          "drain_tuple": 1.3601500075310469,
+          "drain_replay": 12.470500019844621,
+          "join_tuple": 4.637833335436881,
+          "join_replay": 19.782031231443398
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "render_compiled": 259.22104,
+          "compile_and_render": 1039.608325,
+          "join_replay": 20.090988764422946,
+          "join_tuple": 4.829472008471687,
+          "drain_replay": 12.61129102203995,
+          "drain_tuple": 1.2651999946683645
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 266.86417,
+          "compile_and_render": 1125.5396,
+          "join_replay": 19.857603692798875,
+          "join_tuple": 4.4772773593043285,
+          "drain_replay": 13.73970799613744,
+          "drain_tuple": 1.5657668001949787
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 267.10729,
+          "compile_and_render": 1089.6396000000002,
+          "join_replay": 21.67609374737367,
+          "join_tuple": 5.0127773235241575,
+          "drain_replay": 13.683375029359013,
+          "drain_tuple": 1.3246836140751839
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 295.30333,
+          "compile_and_render": 1679.4979250000001,
+          "join_replay": 20.600259958882816,
+          "join_tuple": 4.283722024410963,
+          "drain_replay": 13.626375002786517,
+          "drain_tuple": 1.244099996984005
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 263.370415,
+          "compile_and_render": 1033.2,
+          "join_replay": 20.698542430181988,
+          "join_tuple": 4.4570833366985125,
+          "drain_replay": 13.50587501656264,
+          "drain_tuple": 1.2527168029919267
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 290.54979,
+          "compile_and_render": 1641.4073,
+          "join_replay": 21.67317747080233,
+          "join_tuple": 5.829721999665101,
+          "drain_replay": 14.11862502573058,
+          "drain_tuple": 1.2902500107884407
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 263.116875,
+          "compile_and_render": 1036.144775,
+          "join_replay": 19.217759981984273,
+          "join_tuple": 4.039388654443125,
+          "drain_replay": 12.54866598173976,
+          "drain_tuple": 1.2391499942168593
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 271.36146,
+          "compile_and_render": 1109.808325,
+          "join_replay": 20.798853729502298,
+          "join_tuple": 4.884222677598397,
+          "drain_replay": 12.712249998003244,
+          "drain_tuple": 1.501600001938641
+        }
+      ]
+    ],
+    [
+      [
+        "generator",
+        {
+          "render_compiled": 259.600415,
+          "compile_and_render": 1018.369775,
+          "join_replay": 20.487447472987697,
+          "join_tuple": 4.708333328987162,
+          "drain_replay": 12.644207978155464,
+          "drain_tuple": 1.2386335991322994
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 278.39291499999996,
+          "compile_and_render": 1059.0,
+          "join_replay": 21.193957509240136,
+          "join_tuple": 4.574528002801041,
+          "drain_replay": 13.401250005699694,
+          "drain_tuple": 1.4685668051242828
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 258.119795,
+          "compile_and_render": 1072.659375,
+          "join_replay": 20.201875013299286,
+          "join_tuple": 4.080388695001602,
+          "drain_replay": 13.632417016196996,
+          "drain_tuple": 1.2674164026975632
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 256.644165,
+          "compile_and_render": 1011.009375,
+          "join_replay": 21.0272912227083,
+          "join_tuple": 4.8156386862198515,
+          "drain_replay": 13.954583031591028,
+          "drain_tuple": 1.2513000052422285
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 252.98104,
+          "compile_and_render": 1033.97605,
+          "join_replay": 21.189478793530725,
+          "join_tuple": 4.928472025009493,
+          "drain_replay": 13.425834011286497,
+          "drain_tuple": 1.2593832099810243
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 254.065,
+          "compile_and_render": 1337.03125,
+          "join_replay": 20.78338628052734,
+          "join_tuple": 4.325166655083497,
+          "drain_replay": 13.923791993875057,
+          "drain_tuple": 1.2824999867007136
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 262.00708,
+          "compile_and_render": 1020.98125,
+          "join_replay": 19.608177535701543,
+          "join_tuple": 4.351777994694809,
+          "drain_replay": 13.034874980803579,
+          "drain_tuple": 2.01626680791378
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 265.595835,
+          "compile_and_render": 1085.1375,
+          "join_replay": 20.407551201060414,
+          "join_tuple": 4.6534166516115265,
+          "drain_replay": 12.704332999419421,
+          "drain_tuple": 1.5199000015854836
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "compile_and_render": 1068.26875,
+          "render_compiled": 258.802705,
+          "drain_tuple": 1.3179500121623278,
+          "drain_replay": 13.398165989201516,
+          "join_tuple": 4.139805329032242,
+          "join_replay": 21.095365009387024
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1014.401025,
+          "render_compiled": 252.07104500000003,
+          "drain_tuple": 1.249750005081296,
+          "drain_replay": 13.255916011985391,
+          "join_tuple": 4.637527357166012,
+          "join_replay": 20.58916630630847
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1005.946875,
+          "render_compiled": 265.89625,
+          "drain_tuple": 1.231166790239513,
+          "drain_replay": 12.198708020150661,
+          "join_tuple": 4.796278003292779,
+          "join_replay": 19.59020875801798
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1003.82085,
+          "render_compiled": 255.12375,
+          "drain_tuple": 1.2203663820400834,
+          "drain_replay": 12.907291995361447,
+          "join_tuple": 4.2534446499,
+          "join_replay": 19.330312497913837
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1004.001025,
+          "render_compiled": 257.61332999999996,
+          "drain_tuple": 1.2246331898495555,
+          "drain_replay": 12.743792030960321,
+          "join_tuple": 4.343611343453328,
+          "join_replay": 19.35718748427462
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1071.0614750000002,
+          "render_compiled": 259.098335,
+          "drain_tuple": 1.2713999953120947,
+          "drain_replay": 12.702957959845662,
+          "join_tuple": 4.612500003228585,
+          "join_replay": 19.692707501235418
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1017.3823000000001,
+          "render_compiled": 280.246455,
+          "drain_tuple": 1.5243832021951675,
+          "drain_replay": 13.337749987840652,
+          "join_tuple": 4.653389332816005,
+          "join_replay": 21.072447489132173
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1034.2,
+          "render_compiled": 261.0675,
+          "drain_tuple": 1.2244832003489137,
+          "drain_replay": 13.042458042036742,
+          "join_tuple": 4.192916676402092,
+          "join_replay": 19.43291623319965
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "compile_and_render": 993.476025,
+          "render_compiled": 293.7775,
+          "drain_tuple": 1.2576163979247212,
+          "drain_replay": 13.892874994780868,
+          "join_tuple": 4.1911113463963074,
+          "join_replay": 21.584427522611804
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1015.0177,
+          "render_compiled": 253.48395499999998,
+          "drain_tuple": 1.262016803957522,
+          "drain_replay": 13.237915991339833,
+          "join_tuple": 4.578500015971561,
+          "join_replay": 20.563593789120205
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 996.823975,
+          "render_compiled": 259.500625,
+          "drain_tuple": 1.2224999954923987,
+          "drain_replay": 12.30683404719457,
+          "join_tuple": 3.977305993127326,
+          "join_replay": 19.037864985875785
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1000.785425,
+          "render_compiled": 254.670625,
+          "drain_tuple": 1.2143332045525312,
+          "drain_replay": 12.368790979962796,
+          "join_tuple": 4.690833350953956,
+          "join_replay": 20.209791255183518
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1036.19895,
+          "render_compiled": 262.82833500000004,
+          "drain_tuple": 2.053233189508319,
+          "drain_replay": 12.316957989241928,
+          "join_tuple": 4.493528006908794,
+          "join_replay": 20.21552005317062
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1101.0396,
+          "render_compiled": 309.916875,
+          "drain_tuple": 1.5059999888762832,
+          "drain_replay": 15.958499978296459,
+          "join_tuple": 4.5935553110515075,
+          "join_replay": 25.10400998289697
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1340.49895,
+          "render_compiled": 344.90333000000004,
+          "drain_tuple": 1.6186668071895838,
+          "drain_replay": 18.680375011172146,
+          "join_tuple": 6.542499992065132,
+          "join_replay": 26.443593742442317
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1716.379175,
+          "render_compiled": 502.305625,
+          "drain_tuple": 1.3494332088157535,
+          "drain_replay": 14.38591699115932,
+          "join_tuple": 5.081027979031205,
+          "join_replay": 24.399271205766127
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "render_compiled": 251.40582999999998,
+          "compile_and_render": 1040.46355,
+          "join_replay": 19.722082506632432,
+          "join_tuple": 4.06016669391344,
+          "drain_replay": 12.84179202048108,
+          "drain_tuple": 2.093916409648955
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 384.41292,
+          "compile_and_render": 1505.588525,
+          "join_replay": 23.01849002833478,
+          "join_tuple": 5.447333329357207,
+          "drain_replay": 14.692208962514997,
+          "drain_tuple": 1.469883183017373
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 250.67854,
+          "compile_and_render": 1032.99375,
+          "join_replay": 21.215312444837764,
+          "join_tuple": 4.795972025021911,
+          "drain_replay": 13.418917020317167,
+          "drain_tuple": 1.6514335991814733
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 265.12521000000004,
+          "compile_and_render": 1044.0927,
+          "join_replay": 19.240937472204678,
+          "join_tuple": 4.129556007683277,
+          "drain_replay": 13.081707991659641,
+          "drain_tuple": 1.2455663876608014
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 254.47396,
+          "compile_and_render": 997.54375,
+          "join_replay": 19.07333375129383,
+          "join_tuple": 4.2162220148990555,
+          "drain_replay": 13.394415960647166,
+          "drain_tuple": 1.2637999840080738
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 256.99791500000003,
+          "compile_and_render": 1028.228125,
+          "join_replay": 20.97979246173054,
+          "join_tuple": 4.822333343327045,
+          "drain_replay": 13.086875027511269,
+          "drain_tuple": 1.2573168147355318
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 251.779585,
+          "compile_and_render": 1101.8979,
+          "join_replay": 19.813228718703613,
+          "join_tuple": 4.787333348455529,
+          "drain_replay": 12.725333974231035,
+          "drain_tuple": 1.2327499920502305
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 252.79875,
+          "compile_and_render": 991.117725,
+          "join_replay": 19.784167452598922,
+          "join_tuple": 3.9813613208631673,
+          "drain_replay": 12.88716698763892,
+          "drain_tuple": 1.2203499907627702
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "render_compiled": 251.41958499999998,
+          "compile_and_render": 983.128125,
+          "join_replay": 19.47609373019077,
+          "join_tuple": 3.913666703738272,
+          "drain_replay": 13.227457995526493,
+          "drain_tuple": 1.2291163904592395
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 257.248125,
+          "compile_and_render": 1027.65625,
+          "join_replay": 20.050988750881515,
+          "join_tuple": 4.74299998798718,
+          "drain_replay": 15.328625042457134,
+          "drain_tuple": 1.4391500037163496
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 257.70396,
+          "compile_and_render": 1006.2646,
+          "join_replay": 19.051771305385046,
+          "join_tuple": 4.142693981217842,
+          "drain_replay": 12.380291998852044,
+          "drain_tuple": 1.2549664126709104
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 252.06417000000002,
+          "compile_and_render": 995.3426999999999,
+          "join_replay": 20.5539062153548,
+          "join_tuple": 4.569943994283676,
+          "drain_replay": 13.17016698885709,
+          "drain_tuple": 1.2414332013577223
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 257.25146,
+          "compile_and_render": 1055.50415,
+          "join_replay": 20.20890620769933,
+          "join_tuple": 4.648777345816295,
+          "drain_replay": 13.242291985079646,
+          "drain_tuple": 1.2247167993336916
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 316.4725,
+          "compile_and_render": 1038.71875,
+          "join_replay": 19.323177548358217,
+          "join_tuple": 4.039777986084421,
+          "drain_replay": 12.487417028751224,
+          "drain_tuple": 1.2302163988351822
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 253.99625,
+          "compile_and_render": 997.4916750000001,
+          "join_replay": 19.777396228164434,
+          "join_tuple": 4.655638670859237,
+          "drain_replay": 12.274458014871925,
+          "drain_tuple": 1.556816790252924
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 251.090205,
+          "compile_and_render": 1031.366675,
+          "join_replay": 19.98750005441252,
+          "join_tuple": 4.049083334393799,
+          "drain_replay": 13.418332964647561,
+          "drain_tuple": 1.2712999945506454
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "compile_and_render": 1076.6270749999999,
+          "render_compiled": 263.72916499999997,
+          "drain_tuple": 1.776549988426268,
+          "drain_replay": 14.083582966122776,
+          "join_tuple": 4.099500016309321,
+          "join_replay": 20.82666745991446
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1074.375,
+          "render_compiled": 268.059375,
+          "drain_tuple": 1.2243499979376793,
+          "drain_replay": 13.334624993149191,
+          "join_tuple": 4.364222016495963,
+          "join_replay": 21.62390621379018
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1026.74375,
+          "render_compiled": 290.80521000000005,
+          "drain_tuple": 1.6289499821141362,
+          "drain_replay": 17.240834014955908,
+          "join_tuple": 4.656721993039052,
+          "join_replay": 22.662865012534894
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1537.2875,
+          "render_compiled": 306.522085,
+          "drain_tuple": 1.6622000141069293,
+          "drain_replay": 13.272040989249945,
+          "join_tuple": 5.290193987699847,
+          "join_replay": 27.28401123022195
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1119.109375,
+          "render_compiled": 260.6075,
+          "drain_tuple": 1.409066398628056,
+          "drain_replay": 12.38454197300598,
+          "join_tuple": 4.624333349056542,
+          "join_replay": 20.004687539767474
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1095.2448,
+          "render_compiled": 265.72666499999997,
+          "drain_tuple": 1.3181163929402828,
+          "drain_replay": 13.536249985918403,
+          "join_tuple": 4.9483613499129815,
+          "join_replay": 21.167187514947727
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1074.2635500000001,
+          "render_compiled": 268.334375,
+          "drain_tuple": 1.7565335845574737,
+          "drain_replay": 13.103250006679446,
+          "join_tuple": 4.209555336274207,
+          "join_replay": 20.489427479333244
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1109.49375,
+          "render_compiled": 261.074165,
+          "drain_tuple": 1.9825999857857823,
+          "drain_replay": 13.705332996323705,
+          "join_tuple": 4.475666675716639,
+          "join_replay": 20.29260380368214
+        }
+      ]
+    ],
+    [
+      [
+        "join",
+        {
+          "compile_and_render": 1371.182275,
+          "render_compiled": 269.301875,
+          "drain_tuple": 1.276549999602139,
+          "drain_replay": 13.224667054601014,
+          "join_tuple": 4.222666650700073,
+          "join_replay": 19.77546875423286
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1003.3552,
+          "render_compiled": 261.062705,
+          "drain_tuple": 1.2538168113678694,
+          "drain_replay": 12.305625015869737,
+          "join_tuple": 3.9908606947089234,
+          "join_replay": 18.93260377983097
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1025.102075,
+          "render_compiled": 288.47771,
+          "drain_tuple": 4.241033620201051,
+          "drain_replay": 13.410125044174492,
+          "join_tuple": 9.929499976957837,
+          "join_replay": 22.20817747002002
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1241.6260249999998,
+          "render_compiled": 276.73625,
+          "drain_tuple": 1.24921640381217,
+          "drain_replay": 15.631792019121349,
+          "join_tuple": 4.7086393072580295,
+          "join_replay": 23.41458253795281
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1114.97915,
+          "render_compiled": 274.07771,
+          "drain_tuple": 1.2792831985279918,
+          "drain_replay": 15.277290949597955,
+          "join_tuple": 5.310944669569532,
+          "join_replay": 22.361302544595674
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1058.30625,
+          "render_compiled": 272.72416999999996,
+          "drain_tuple": 1.300016394816339,
+          "drain_replay": 12.582292023580521,
+          "join_tuple": 4.646444693207741,
+          "join_replay": 20.498437515925616
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1089.0645749999999,
+          "render_compiled": 266.5475,
+          "drain_tuple": 1.5219500055536628,
+          "drain_replay": 12.844375043641776,
+          "join_tuple": 4.249110662688811,
+          "join_replay": 19.96395869355183
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1094.2677250000002,
+          "render_compiled": 267.663125,
+          "drain_tuple": 1.2433331925421953,
+          "drain_replay": 13.137375004589558,
+          "join_tuple": 4.385750003469487,
+          "join_replay": 20.095521249459125
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "render_compiled": 279.66917,
+          "compile_and_render": 1075.988525,
+          "join_replay": 20.44838503934443,
+          "join_tuple": 4.037555307149887,
+          "drain_replay": 12.413958960678428,
+          "drain_tuple": 1.2256836052984
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 273.48771,
+          "compile_and_render": 1034.6,
+          "join_replay": 21.095207484904677,
+          "join_tuple": 5.307861332160731,
+          "drain_replay": 14.244541001971811,
+          "drain_tuple": 1.2878000037744641
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 248.397295,
+          "compile_and_render": 978.3,
+          "join_replay": 19.665156287373975,
+          "join_tuple": 4.72308334428817,
+          "drain_replay": 12.279667018447071,
+          "drain_tuple": 1.2462168000638485
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 245.151665,
+          "compile_and_render": 951.246875,
+          "join_replay": 19.27916622662451,
+          "join_tuple": 3.7387780224283538,
+          "drain_replay": 12.70887500140816,
+          "drain_tuple": 2.0723999943584204
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 254.665625,
+          "compile_and_render": 1044.3177,
+          "join_replay": 19.596980055212043,
+          "join_tuple": 4.528138670139015,
+          "drain_replay": 13.0317080183886,
+          "drain_tuple": 1.4908499782904983
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 254.53167000000002,
+          "compile_and_render": 973.159375,
+          "join_replay": 21.082916209707037,
+          "join_tuple": 4.540499998256564,
+          "drain_replay": 12.65629194676876,
+          "drain_tuple": 1.3141500065103173
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 251.95125,
+          "compile_and_render": 962.277075,
+          "join_replay": 20.47000001766719,
+          "join_tuple": 4.572500009089708,
+          "drain_replay": 13.400416006334126,
+          "drain_tuple": 1.238383585587144
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 254.06167000000002,
+          "compile_and_render": 977.740625,
+          "join_replay": 19.092656220891513,
+          "join_tuple": 4.0060280201335745,
+          "drain_replay": 12.855750042945147,
+          "drain_tuple": 1.2319331988692284
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "render_compiled": 272.215625,
+          "compile_and_render": 1092.395825,
+          "join_replay": 20.98546872730367,
+          "join_tuple": 4.51552801920722,
+          "drain_replay": 14.365833019837737,
+          "drain_tuple": 1.253516785800457
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 249.411455,
+          "compile_and_render": 971.779175,
+          "join_replay": 19.927864996134304,
+          "join_tuple": 4.495028018330534,
+          "drain_replay": 13.227624993305653,
+          "drain_tuple": 1.2194331968203187
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 257.674165,
+          "compile_and_render": 966.6677,
+          "join_replay": 19.64755247172434,
+          "join_tuple": 4.925111347498993,
+          "drain_replay": 13.146000041160733,
+          "drain_tuple": 1.2546499958261847
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 255.368335,
+          "compile_and_render": 975.259375,
+          "join_replay": 19.253749997005798,
+          "join_tuple": 4.684889339841902,
+          "drain_replay": 11.99800003087148,
+          "drain_tuple": 1.2318668188527226
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 263.01271,
+          "compile_and_render": 1092.20625,
+          "join_replay": 23.718021257082,
+          "join_tuple": 4.728916683234274,
+          "drain_replay": 12.60608300799504,
+          "drain_tuple": 1.3181335991248488
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 245.84104000000002,
+          "compile_and_render": 963.275,
+          "join_replay": 19.815624982584268,
+          "join_tuple": 3.888778000449141,
+          "drain_replay": 13.079459022264928,
+          "drain_tuple": 1.234466815367341
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 270.20521,
+          "compile_and_render": 1135.195825,
+          "join_replay": 21.81088500947226,
+          "join_tuple": 5.118888686411083,
+          "drain_replay": 15.22875000955537,
+          "drain_tuple": 1.4167831977829337
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 265.21625,
+          "compile_and_render": 1067.363525,
+          "join_replay": 19.561042499844916,
+          "join_tuple": 4.540971984776358,
+          "drain_replay": 13.481249974574894,
+          "drain_tuple": 1.4060999965295196
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "compile_and_render": 1037.198975,
+          "render_compiled": 259.899165,
+          "drain_tuple": 1.2401999905705452,
+          "drain_replay": 12.142207997385412,
+          "join_tuple": 4.2152226669713855,
+          "join_replay": 18.341511240578257
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 972.08855,
+          "render_compiled": 256.088335,
+          "drain_tuple": 1.2514000060036778,
+          "drain_replay": 12.792584020644426,
+          "join_tuple": 4.6975833441441255,
+          "join_replay": 20.556093732011504
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 990.9,
+          "render_compiled": 255.28625,
+          "drain_tuple": 1.239616796374321,
+          "drain_replay": 13.056291034445167,
+          "join_tuple": 4.574638674966991,
+          "join_replay": 20.10651005548425
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 991.9989499999999,
+          "render_compiled": 247.06229000000002,
+          "drain_tuple": 1.2313499813899398,
+          "drain_replay": 13.052750029601157,
+          "join_tuple": 4.30024997331202,
+          "join_replay": 19.774427491938695
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 968.5926999999999,
+          "render_compiled": 249.61208,
+          "drain_tuple": 1.2255999958142638,
+          "drain_replay": 12.764082988724113,
+          "join_tuple": 4.1882773318017525,
+          "join_replay": 19.369843794265762
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 982.90625,
+          "render_compiled": 274.95146,
+          "drain_tuple": 1.2459664139896631,
+          "drain_replay": 13.209624972660094,
+          "join_tuple": 4.872555340019365,
+          "join_replay": 20.63677122350782
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 967.475,
+          "render_compiled": 251.76208499999998,
+          "drain_tuple": 1.2314668158069253,
+          "drain_replay": 12.133583019021899,
+          "join_tuple": 4.686305338206391,
+          "join_replay": 26.088906233781017
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 968.1427,
+          "render_compiled": 254.11521,
+          "drain_tuple": 1.2218500021845102,
+          "drain_replay": 12.275832996238023,
+          "join_tuple": 4.137860649886231,
+          "join_replay": 19.335519973537885
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "compile_and_render": 951.503125,
+          "render_compiled": 247.573335,
+          "drain_tuple": 1.2255168054252863,
+          "drain_replay": 12.727416993584484,
+          "join_tuple": 3.937861300073564,
+          "join_replay": 18.746718706097454
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1321.6583500000002,
+          "render_compiled": 265.46083500000003,
+          "drain_tuple": 1.2583167990669608,
+          "drain_replay": 13.525124988518655,
+          "join_tuple": 4.708694682146112,
+          "join_replay": 20.202812520437874
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1081.7052250000002,
+          "render_compiled": 266.42021,
+          "drain_tuple": 1.2738999910652637,
+          "drain_replay": 13.619165983982384,
+          "join_tuple": 4.383610677905381,
+          "join_replay": 21.784374985145405
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1011.1052,
+          "render_compiled": 260.334375,
+          "drain_tuple": 1.2326499912887812,
+          "drain_replay": 13.260999985504895,
+          "join_tuple": 4.805361347583433,
+          "join_replay": 20.535364965326153
+        }
+      ],
+      [
+        "baseline",
+        {
+          "compile_and_render": 1004.91875,
+          "render_compiled": 252.45270499999998,
+          "drain_tuple": 1.2240831973031163,
+          "drain_replay": 13.485041970852762,
+          "join_tuple": 4.7559446732824044,
+          "join_replay": 21.064478714833967
+        }
+      ],
+      [
+        "join",
+        {
+          "compile_and_render": 1046.175,
+          "render_compiled": 259.74125,
+          "drain_tuple": 1.3731668004766107,
+          "drain_replay": 12.961417029146105,
+          "join_tuple": 4.690000011275212,
+          "join_replay": 20.45229120994918
+        }
+      ],
+      [
+        "generator",
+        {
+          "compile_and_render": 1056.4864499999999,
+          "render_compiled": 268.473335,
+          "drain_tuple": 1.260450016707182,
+          "drain_replay": 12.376416998449713,
+          "join_tuple": 4.4718053347120685,
+          "join_replay": 19.53687497007195
+        }
+      ],
+      [
+        "both",
+        {
+          "compile_and_render": 1044.879175,
+          "render_compiled": 254.123125,
+          "drain_tuple": 1.2272499967366457,
+          "drain_replay": 12.35483301570639,
+          "join_tuple": 4.3850833317264915,
+          "join_replay": 18.967916257679462
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "render_compiled": 273.8525,
+          "compile_and_render": 1186.5927,
+          "join_replay": 22.699114997521974,
+          "join_tuple": 4.651778028346598,
+          "drain_replay": 13.451749982777983,
+          "drain_tuple": 1.7013999866321683
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 397.797915,
+          "compile_and_render": 1368.802075,
+          "join_replay": 20.213230018271133,
+          "join_tuple": 4.072360655603309,
+          "drain_replay": 13.735124957747757,
+          "drain_tuple": 1.3344999868422747
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 286.79479,
+          "compile_and_render": 1212.9927,
+          "join_replay": 22.449011230492033,
+          "join_tuple": 5.8945273437226815,
+          "drain_replay": 13.988291029818356,
+          "drain_tuple": 1.2363167945295572
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 283.643125,
+          "compile_and_render": 1235.690625,
+          "join_replay": 20.114896251470782,
+          "join_tuple": 4.792500015658637,
+          "drain_replay": 14.133832999505103,
+          "drain_tuple": 1.3573999982327223
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 258.57542,
+          "compile_and_render": 1079.440625,
+          "join_replay": 20.278750016586855,
+          "join_tuple": 4.7183886636048555,
+          "drain_replay": 12.499833945184946,
+          "drain_tuple": 1.2433836003765464
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 273.90625,
+          "compile_and_render": 1057.815625,
+          "join_replay": 21.348541267798282,
+          "join_tuple": 5.074305343441665,
+          "drain_replay": 14.048165990971029,
+          "drain_tuple": 1.3334332033991814
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 266.40625,
+          "compile_and_render": 1019.07605,
+          "join_replay": 19.81843750400003,
+          "join_tuple": 3.998305338124434,
+          "drain_replay": 12.948208954185247,
+          "drain_tuple": 1.2309000128880143
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 255.41979,
+          "compile_and_render": 1056.8614499999999,
+          "join_replay": 18.932656239485368,
+          "join_tuple": 3.7620833221202097,
+          "drain_replay": 12.551166000775993,
+          "drain_tuple": 1.7780999885872006
+        }
+      ]
+    ],
+    [
+      [
+        "both",
+        {
+          "render_compiled": 252.30083499999998,
+          "compile_and_render": 975.92085,
+          "join_replay": 18.64562502305489,
+          "join_tuple": 4.177471972070634,
+          "drain_replay": 12.320959009230137,
+          "drain_tuple": 1.2271499959751964
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 255.19896,
+          "compile_and_render": 1028.80105,
+          "join_replay": 19.929426271119155,
+          "join_tuple": 3.9523886516690254,
+          "drain_replay": 13.14120797906071,
+          "drain_tuple": 1.272933604195714
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 258.20292,
+          "compile_and_render": 1010.0708249999999,
+          "join_replay": 19.95322876609862,
+          "join_tuple": 4.743916681036353,
+          "drain_replay": 12.51858298201114,
+          "drain_tuple": 1.2279167771339417
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 254.196665,
+          "compile_and_render": 1026.71145,
+          "join_replay": 20.289062522351742,
+          "join_tuple": 4.505722667090595,
+          "drain_replay": 13.388417020905763,
+          "drain_tuple": 1.2175500160083175
+        }
+      ],
+      [
+        "baseline",
+        {
+          "render_compiled": 256.445625,
+          "compile_and_render": 1819.2479250000001,
+          "join_replay": 24.661666247993708,
+          "join_tuple": 5.269166664220393,
+          "drain_replay": 14.172333001624793,
+          "drain_tuple": 1.3018500059843063
+        }
+      ],
+      [
+        "generator",
+        {
+          "render_compiled": 255.34854,
+          "compile_and_render": 1060.49585,
+          "join_replay": 19.963802478741854,
+          "join_tuple": 4.545166700457533,
+          "drain_replay": 12.585584016051143,
+          "drain_tuple": 1.2580164009705186
+        }
+      ],
+      [
+        "join",
+        {
+          "render_compiled": 246.9575,
+          "compile_and_render": 1013.966675,
+          "join_replay": 19.713125002454035,
+          "join_tuple": 3.6983886578430734,
+          "drain_replay": 13.081500015687197,
+          "drain_tuple": 1.3092000037431717
+        }
+      ],
+      [
+        "both",
+        {
+          "render_compiled": 260.73542000000003,
+          "compile_and_render": 1031.295825,
+          "join_replay": 19.559427528292872,
+          "join_tuple": 3.907833325987061,
+          "drain_replay": 12.919165950734168,
+          "drain_tuple": 2.055933210067451
+        }
+      ]
+    ]
+  ],
+  "executable_sha256": {
+    "baseline": "df610237782924c8c1e612566ea48eaaece6d0ec59d2c33e4be0bbd17e9f1f39",
+    "generator": "75b7dcfb00075eaa811e79e041619a4b8219f37eab279c6778f8f9534d2dc493",
+    "join": "44450a4efeae07d44d4118001f84fdc1a9223ace05f720619e3e6f360a579af5",
+    "both": "fb0b985af8914c2e82d8975c74f5ab9e7200946cc861dbbbc81c4abc896dc590"
+  }
+}

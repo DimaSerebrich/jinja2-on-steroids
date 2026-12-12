@@ -1,0 +1,66 @@
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -50,7 +50,7 @@
+         if self.optimizer is not None and not frame.eval_ctx.volatile:
+             new_node = self.optimizer.visit(node, frame.eval_ctx)
+ 
+-            if new_node != node:
++            if new_node is not node and new_node != node:
+                 return self.visit(new_node, frame)
+ 
+         return f(self, node, frame, **kwargs)
+@@ -846,18 +846,20 @@
+         # environment into a local name
+         envenv = "" if self.defer_init else ", environment=environment"
+ 
+-        # do we have an extends tag at all?  If not, we can save some
+-        # overhead by just not processing any inheritance code.
+-        have_extends = node.find(nodes.Extends) is not None
+-
+-        # find all blocks
+-        for block in node.find_all(nodes.Block):
+-            if block.name in self.blocks:
+-                self.fail(f"block {block.name!r} defined twice", block.lineno)
+-            self.blocks[block.name] = block
+-
+-        # find all imports and import them
+-        for import_ in node.find_all(nodes.ImportedName):
++        have_extends = False
++        imports = []
++        for child in node.find_all((nodes.Extends, nodes.Block, nodes.ImportedName)):
++            if isinstance(child, nodes.Block):
++                if child.name in self.blocks:
++                    self.fail(f"block {child.name!r} defined twice", child.lineno)
++                self.blocks[child.name] = child
++            elif isinstance(child, nodes.ImportedName):
++                imports.append(child)
++            else:
++                have_extends = True
++
++        # Emit imports in discovery order after validating all blocks.
++        for import_ in imports:
+             if import_.importname not in self.import_aliases:
+                 imp = import_.importname
+                 self.import_aliases[imp] = alias = self.temporary_identifier()
+--- a/src/jinja2/lexer.py
++++ b/src/jinja2/lexer.py
+@@ -680,12 +680,13 @@
+             Only ``\\n``, ``\\r\\n`` and ``\\r`` are treated as line
+             breaks.
+         """
+-        lines = newline_re.split(source)[::2]
+-
+-        if not self.keep_trailing_newline and lines[-1] == "":
+-            del lines[-1]
+-
+-        source = "\n".join(lines)
++        # Normalize CRLF before lone CR. Treat str subclasses as plain text.
++        if type(source) is not str or "\r" in source:
++            source = str.replace(source, "\r\n", "\n").replace("\r", "\n")
++
++        if not self.keep_trailing_newline and source.endswith("\n"):
++            source = source[:-1]
++
+         pos = 0
+         lineno = 1
+         stack = ["root"]

@@ -1,0 +1,294 @@
+   4            RETURN_GENERATOR
+                POP_TOP
+        L1:     RESUME_CHECK             0
+
+   5            LOAD_FAST_BORROW         0 (context)
+                LOAD_ATTR                0 (resolve_or_missing)
+                STORE_FAST               3 (resolve)
+
+   6            LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_INSTANCE_VALUE 2 (undefined)
+                STORE_FAST               4 (undefined)
+
+   7            LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_NONDESCRIPTOR_WITH_VALUES 4 (concat)
+                STORE_FAST               5 (concat)
+
+   8            LOAD_GLOBAL_MODULE       6 (Undefined)
+                STORE_FAST               6 (cond_expr_undefined)
+
+   9            NOP
+
+  10            LOAD_FAST_BORROW         3 (resolve)
+                PUSH_NULL
+                LOAD_CONST               1 ('orders')
+                CALL_BOUND_METHOD_EXACT_ARGS 1
+                STORE_FAST               7 (l_0_orders)
+
+  11    L2:     NOP
+
+  12    L3:     LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_INSTANCE_VALUE 8 (filters)
+                LOAD_CONST               2 ('format')
+                BINARY_OP_SUBSCR_DICT   26 ([])
+                STORE_FAST               8 (t_1)
+
+  17    L4:     NOP
+
+  18    L5:     LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_INSTANCE_VALUE 8 (filters)
+                LOAD_CONST               4 ('length')
+                BINARY_OP_SUBSCR_DICT   26 ([])
+                STORE_FAST               9 (t_2)
+
+  23    L6:     NOP
+
+  24            LOAD_CONST               6 ('<!doctype html>\n<html lang="en">\n<title>Daily orders</title>\n<h1>Daily orders</h1>\n<table>\n  <thead><tr><th>Order</th><th>Customer</th><th>Status</th><th>Amount</th></tr></thead>\n  <tbody>\n  ')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  25            LOAD_FAST_BORROW_LOAD_FAST_BORROW 113 (l_0_orders, missing)
+                IS_OP                    0 (is)
+                POP_JUMP_IF_FALSE       10 (to L7)
+                NOT_TAKEN
+                LOAD_FAST_BORROW         4 (undefined)
+                PUSH_NULL
+                LOAD_CONST               1 ('orders')
+                LOAD_CONST               7 (('name',))
+                CALL_KW                  1
+                JUMP_FORWARD             1 (to L8)
+        L7:     LOAD_FAST                7 (l_0_orders)
+        L8:     GET_ITER_VIRTUAL         0
+        L9:     FOR_ITER_LIST          207 (to L12)
+                STORE_FAST              10 (l_1_order)
+
+  26            BUILD_MAP                0
+                STORE_FAST              11 (_loop_vars)
+
+  27            NOP
+
+  28            LOAD_CONST               8 ('\n    <tr data-order="')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  29            LOAD_GLOBAL_MODULE      15 (escape + NULL)
+                LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_METHOD_WITH_VALUES 17 (getattr + NULL|self)
+                LOAD_FAST_BORROW        10 (l_1_order)
+                LOAD_CONST               9 ('id')
+                CALL_PY_EXACT_ARGS       2
+                CALL_PY_EXACT_ARGS       1
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  30            LOAD_CONST              10 ('">\n      <td>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  31            LOAD_GLOBAL_MODULE      15 (escape + NULL)
+                LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_METHOD_WITH_VALUES 17 (getattr + NULL|self)
+                LOAD_FAST_BORROW        10 (l_1_order)
+                LOAD_CONST               9 ('id')
+                CALL_PY_EXACT_ARGS       2
+                CALL_PY_EXACT_ARGS       1
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  32            LOAD_CONST              11 ('</td><td>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  33            LOAD_GLOBAL_MODULE      15 (escape + NULL)
+                LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_METHOD_WITH_VALUES 17 (getattr + NULL|self)
+                LOAD_FAST_BORROW        10 (l_1_order)
+                LOAD_CONST              12 ('customer')
+                CALL_PY_EXACT_ARGS       2
+                CALL_PY_EXACT_ARGS       1
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  34            LOAD_CONST              13 ('</td>\n      <td>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  35            LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_METHOD_WITH_VALUES 17 (getattr + NULL|self)
+                LOAD_FAST_BORROW        10 (l_1_order)
+                LOAD_CONST              14 ('paid')
+                CALL_PY_EXACT_ARGS       2
+                TO_BOOL_BOOL
+                POP_JUMP_IF_FALSE        8 (to L10)
+                NOT_TAKEN
+
+  36            NOP
+
+  37            LOAD_CONST              15 ('Paid')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+                JUMP_FORWARD             6 (to L11)
+
+  39   L10:     NOP
+
+  40            LOAD_CONST              16 ('Pending')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  41   L11:     LOAD_CONST              13 ('</td>\n      <td>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  42            LOAD_GLOBAL_MODULE      15 (escape + NULL)
+                LOAD_FAST_BORROW         8 (t_1)
+                PUSH_NULL
+                LOAD_CONST              17 ('%.2f')
+                LOAD_FAST_BORROW         2 (environment)
+                LOAD_ATTR_METHOD_WITH_VALUES 17 (getattr + NULL|self)
+                LOAD_FAST_BORROW        10 (l_1_order)
+                LOAD_CONST              18 ('cents')
+                CALL_PY_EXACT_ARGS       2
+                LOAD_SMALL_INT         100
+                BINARY_OP               11 (/)
+                CALL_PY_GENERAL          2
+                CALL_PY_EXACT_ARGS       1
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  43            LOAD_CONST              19 ('</td>\n    </tr>\n  ')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+                JUMP_BACKWARD_NO_JIT   209 (to L9)
+
+  25   L12:     END_FOR
+                POP_ITER
+
+  44            LOAD_FAST                1 (missing)
+                STORE_FAST              10 (l_1_order)
+
+  45            LOAD_CONST              20 ('\n  </tbody>\n</table>\n<p>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  46            LOAD_GLOBAL_MODULE      15 (escape + NULL)
+                LOAD_FAST                9 (t_2)
+                PUSH_NULL
+                LOAD_FAST_BORROW_LOAD_FAST_BORROW 113 (l_0_orders, missing)
+                IS_OP                    0 (is)
+                POP_JUMP_IF_FALSE       10 (to L13)
+                NOT_TAKEN
+                LOAD_FAST_BORROW         4 (undefined)
+                PUSH_NULL
+                LOAD_CONST               1 ('orders')
+                LOAD_CONST               7 (('name',))
+                CALL_KW                  1
+                JUMP_FORWARD             1 (to L14)
+       L13:     LOAD_FAST                7 (l_0_orders)
+       L14:     CALL_LEN                 1
+                CALL_PY_EXACT_ARGS       1
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+
+  47            LOAD_CONST              21 (' orders</p>\n</html>')
+                YIELD_VALUE              0
+                RESUME_CHECK             9
+                POP_TOP
+                LOAD_COMMON_CONSTANT     7 (None)
+                RETURN_VALUE
+
+  --   L15:     PUSH_EXC_INFO
+
+  13            LOAD_GLOBAL             10 (KeyError)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE       17 (to L17)
+                NOT_TAKEN
+                POP_TOP
+
+  14            LOAD_GLOBAL             12 (internalcode)
+
+  15            LOAD_CONST               3 (<code object t_1 at 0x106a59020, file "<template>", line 14>)
+                MAKE_FUNCTION
+
+  14            CALL                     0
+
+  15            STORE_FAST               8 (t_1)
+       L16:     POP_EXCEPT
+                EXTENDED_ARG             1
+                JUMP_BACKWARD_NO_INTERRUPT 328 (to L4)
+
+  13   L17:     RERAISE                  0
+
+  --   L18:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L19:     PUSH_EXC_INFO
+
+  19            LOAD_GLOBAL             10 (KeyError)
+                CHECK_EXC_MATCH
+                POP_JUMP_IF_FALSE       17 (to L21)
+                NOT_TAKEN
+                POP_TOP
+
+  20            LOAD_GLOBAL             12 (internalcode)
+
+  21            LOAD_CONST               5 (<code object t_2 at 0x106a592f0, file "<template>", line 20>)
+                MAKE_FUNCTION
+
+  20            CALL                     0
+
+  21            STORE_FAST               9 (t_2)
+       L20:     POP_EXCEPT
+                EXTENDED_ARG             1
+                JUMP_BACKWARD_NO_INTERRUPT 338 (to L6)
+
+  19   L21:     RERAISE                  0
+
+  --   L22:     COPY                     3
+                POP_EXCEPT
+                RERAISE                  1
+       L23:     CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                RERAISE                  1
+ExceptionTable:
+  L1 to L2 -> L23 [0] lasti
+  L3 to L4 -> L15 [0]
+  L5 to L6 -> L19 [0]
+  L6 to L15 -> L23 [0] lasti
+  L15 to L16 -> L18 [1] lasti
+  L16 to L17 -> L23 [0] lasti
+  L17 to L18 -> L18 [1] lasti
+  L18 to L19 -> L23 [0] lasti
+  L19 to L20 -> L22 [1] lasti
+  L20 to L21 -> L23 [0] lasti
+  L21 to L22 -> L22 [1] lasti
+  L22 to L23 -> L23 [0] lasti
+
+Disassembly of <code object t_1 at 0x106a59020, file "<template>", line 14>:
+ 14           RESUME                   0
+
+ 16           LOAD_GLOBAL              1 (TemplateRuntimeError + NULL)
+              LOAD_CONST               0 ("No filter named 'format' found.")
+              CALL                     1
+              RAISE_VARARGS            1
+
+Disassembly of <code object t_2 at 0x106a592f0, file "<template>", line 20>:
+ 20           RESUME                   0
+
+ 22           LOAD_GLOBAL              1 (TemplateRuntimeError + NULL)
+              LOAD_CONST               0 ("No filter named 'length' found.")
+              CALL                     1
+              RAISE_VARARGS            1

@@ -1,0 +1,48 @@
+--- a/Objects/unicodeobject.c
++++ b/Objects/unicodeobject.c
+@@ -10110,7 +10110,44 @@
+ #else
+     use_memcpy = 1;
+ #endif
+-    for (i = 0; i < seqlen; i++) {
++    i = 0;
++    if (seplen == 0 && (sep == NULL || PyUnicode_IS_ASCII(sep))) {
++        /* An ASCII prefix has a common kind and needs no separators. */
++        for (; i < seqlen; i++) {
++            item = items[i];
++            if (!PyUnicode_Check(item) || !PyUnicode_IS_ASCII(item)) {
++                break;
++            }
++            Py_ssize_t length = PyUnicode_GET_LENGTH(item);
++            if (length > PY_SSIZE_T_MAX - sz) {
++                PyErr_SetString(PyExc_OverflowError,
++                                "join() result is too long for a Python string");
++                goto onError;
++            }
++            sz += length;
++        }
++        if (i) {
++            maxchar = 127;
++            last_obj = items[i - 1];
++        }
++        if (i == seqlen) {
++            res = PyUnicode_New(sz, 127);
++            if (res == NULL) {
++                goto onError;
++            }
++            Py_UCS1 *dst = PyUnicode_1BYTE_DATA(res);
++            for (i = 0; i < seqlen; ++i) {
++                item = items[i];
++                Py_ssize_t length = PyUnicode_GET_LENGTH(item);
++                memcpy(dst, PyUnicode_DATA(item), length);
++                dst += length;
++            }
++            Py_XDECREF(sep);
++            assert(_PyUnicode_CheckConsistency(res, 1));
++            return res;
++        }
++    }
++    for (; i < seqlen; i++) {
+         size_t add_sz;
+         item = items[i];
+         if (!PyUnicode_Check(item)) {

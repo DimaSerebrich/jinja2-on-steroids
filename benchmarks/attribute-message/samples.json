@@ -1,0 +1,936 @@
+{
+  "common": {
+    "html_sha256": "54643f006a2fd4b603134cc4110426c898895c853ca7b3635d0f80d68e8eb3c9",
+    "html_bytes": 13829,
+    "jinja2": "3.1.6",
+    "markupsafe": "3.0.4",
+    "accelerator": "_speedups.cpython-315-darwin.so"
+  },
+  "repeat": false,
+  "blocks": [
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 939.803125,
+          "render_compiled": 245.17875,
+          "dict_miss": 82.86406242405064,
+          "heap_miss": 83.6079174769111,
+          "dict_optional": 10.537812486290932,
+          "dict_hit": 11.694480053847656
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 911.35415,
+          "render_compiled": 210.382915,
+          "dict_miss": 60.03333241096698,
+          "heap_miss": 82.08885497879237,
+          "dict_optional": 10.273227526340634,
+          "dict_hit": 11.647604987956583
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 906.7396,
+          "render_compiled": 211.79375,
+          "dict_miss": 52.44906249572523,
+          "heap_miss": 81.76333256415091,
+          "dict_optional": 10.915832535829395,
+          "dict_hit": 11.965625017182902
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 955.4323,
+          "render_compiled": 248.971665,
+          "dict_miss": 86.24312496976927,
+          "heap_miss": 88.05958248558454,
+          "dict_optional": 10.09156258078292,
+          "dict_hit": 12.021250004181638
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 944.2885500000001,
+          "render_compiled": 217.089375,
+          "dict_miss": 56.127709976863116,
+          "heap_miss": 84.70000000670552,
+          "dict_optional": 10.555625049164519,
+          "dict_hit": 11.8371874850709
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 1136.028125,
+          "render_compiled": 269.754795,
+          "dict_miss": 85.997084970586,
+          "heap_miss": 86.97833240148611,
+          "dict_optional": 10.510102583793923,
+          "dict_hit": 12.224167439853773
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 1007.79895,
+          "render_compiled": 259.579165,
+          "dict_miss": 87.4985424161423,
+          "heap_miss": 91.23187497607432,
+          "dict_optional": 12.686769914580509,
+          "dict_hit": 12.121769977966323
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 933.721875,
+          "render_compiled": 217.389375,
+          "dict_miss": 75.3395825449843,
+          "heap_miss": 88.62937494996004,
+          "dict_optional": 10.659270046744496,
+          "dict_hit": 13.07708487729542
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 251.56145999999998,
+          "compile_and_render": 973.0864499999999,
+          "dict_hit": 12.75614500627853,
+          "dict_optional": 10.381145111750811,
+          "heap_miss": 86.85104243340902,
+          "dict_miss": 86.30729003925808
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 212.785415,
+          "compile_and_render": 935.346875,
+          "dict_hit": 11.687187507050112,
+          "dict_optional": 10.399687453173101,
+          "heap_miss": 81.63937498466112,
+          "dict_miss": 54.37437503132969
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 220.064585,
+          "compile_and_render": 940.925,
+          "dict_hit": 12.22656253958121,
+          "dict_optional": 10.990522423526272,
+          "heap_miss": 84.88718754961155,
+          "dict_miss": 55.45708496356383
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 250.56375,
+          "compile_and_render": 982.8948,
+          "dict_hit": 11.515417427290231,
+          "dict_optional": 10.68989498890005,
+          "heap_miss": 86.78291502292268,
+          "dict_miss": 84.23624996794388
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 223.18645999999998,
+          "compile_and_render": 941.9854250000001,
+          "dict_hit": 11.799790081568062,
+          "dict_optional": 10.66114753484726,
+          "heap_miss": 85.9774999844376,
+          "dict_miss": 54.44156253361143
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 251.27104500000002,
+          "compile_and_render": 982.7166500000001,
+          "dict_hit": 12.357397499727085,
+          "dict_optional": 11.674062552629039,
+          "heap_miss": 100.11083504650742,
+          "dict_miss": 87.14437499293126
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 252.79666500000002,
+          "compile_and_render": 975.7927,
+          "dict_hit": 12.23781262524426,
+          "dict_optional": 10.689062473829836,
+          "heap_miss": 87.95500005362555,
+          "dict_miss": 84.64687503874302
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 216.75625,
+          "compile_and_render": 933.6021,
+          "dict_hit": 11.597394914133474,
+          "dict_optional": 10.371042444603518,
+          "heap_miss": 85.90291501604952,
+          "dict_miss": 55.345937580568716
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 970.060425,
+          "render_compiled": 251.054375,
+          "dict_miss": 87.1370849199593,
+          "heap_miss": 88.99760490749031,
+          "dict_optional": 10.684062435757369,
+          "dict_hit": 11.927187442779541
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 941.185425,
+          "render_compiled": 222.272295,
+          "dict_miss": 57.02531256247312,
+          "heap_miss": 85.11552252457477,
+          "dict_optional": 10.79239504178986,
+          "dict_hit": 11.938335082959384
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 943.3051999999999,
+          "render_compiled": 218.06,
+          "dict_miss": 55.555519938934594,
+          "heap_miss": 86.06739502283745,
+          "dict_optional": 10.78333254554309,
+          "dict_hit": 12.067604984622449
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 986.778125,
+          "render_compiled": 251.238125,
+          "dict_miss": 84.26197746302933,
+          "heap_miss": 84.12989511271007,
+          "dict_optional": 10.820730094565079,
+          "dict_hit": 12.264167598914355
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 934.1083249999999,
+          "render_compiled": 223.59625,
+          "dict_miss": 54.22145739430562,
+          "heap_miss": 87.54083246458322,
+          "dict_optional": 11.229374940739945,
+          "dict_hit": 12.15500000398606
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 987.4354000000001,
+          "render_compiled": 251.718335,
+          "dict_miss": 101.62645747186616,
+          "heap_miss": 90.15708244987763,
+          "dict_optional": 11.371977452654392,
+          "dict_hit": 12.624062510440126
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 981.1635500000001,
+          "render_compiled": 252.53354000000002,
+          "dict_miss": 87.22135491552763,
+          "heap_miss": 85.47322999220341,
+          "dict_optional": 11.613645037868991,
+          "dict_hit": 12.24999999976717
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 934.2947750000001,
+          "render_compiled": 222.62957999999998,
+          "dict_miss": 55.18677004147321,
+          "heap_miss": 84.3281249399297,
+          "dict_optional": 11.24406247981824,
+          "dict_hit": 12.734477495541796
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 254.246455,
+          "compile_and_render": 973.791675,
+          "dict_hit": 12.00458500534296,
+          "dict_optional": 11.070625041611493,
+          "heap_miss": 86.37499995529652,
+          "dict_miss": 85.64468749682419
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 216.66479,
+          "compile_and_render": 963.973975,
+          "dict_hit": 11.794894962804392,
+          "dict_optional": 10.758334974525496,
+          "heap_miss": 83.81791762076318,
+          "dict_miss": 51.37604253832251
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 217.99645999999998,
+          "compile_and_render": 946.3676999999999,
+          "dict_hit": 11.979894916294143,
+          "dict_optional": 10.888749966397882,
+          "heap_miss": 85.84208248066716,
+          "dict_miss": 53.35791749530472
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 248.4875,
+          "compile_and_render": 976.73125,
+          "dict_hit": 11.90437498735264,
+          "dict_optional": 10.7692698657047,
+          "heap_miss": 86.62114501930773,
+          "dict_miss": 82.68364501418546
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 217.785835,
+          "compile_and_render": 948.878125,
+          "dict_hit": 11.809584975708276,
+          "dict_optional": 11.186772608198225,
+          "heap_miss": 86.27301998785697,
+          "dict_miss": 55.762499978300184
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 248.494795,
+          "compile_and_render": 955.3875,
+          "dict_hit": 11.596042604651302,
+          "dict_optional": 10.811772517627105,
+          "heap_miss": 85.5736450466793,
+          "dict_miss": 82.64979245723225
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 252.0975,
+          "compile_and_render": 979.130225,
+          "dict_hit": 12.213852460263297,
+          "dict_optional": 10.98583496059291,
+          "heap_miss": 85.80729248933494,
+          "dict_miss": 85.71479003876448
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 216.605,
+          "compile_and_render": 947.6958249999999,
+          "dict_hit": 12.086874921806157,
+          "dict_optional": 10.69520745659247,
+          "heap_miss": 86.35020756628364,
+          "dict_miss": 56.4614575705491
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 977.416675,
+          "render_compiled": 249.52604,
+          "dict_miss": 90.05385494674556,
+          "heap_miss": 89.62427004007623,
+          "dict_optional": 10.9278125455603,
+          "dict_hit": 11.879374942509457
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 943.7885500000001,
+          "render_compiled": 221.974585,
+          "dict_miss": 56.8881249637343,
+          "heap_miss": 87.08156237844378,
+          "dict_optional": 10.596354986773804,
+          "dict_hit": 12.044272443745285
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 955.307275,
+          "render_compiled": 222.842085,
+          "dict_miss": 54.6393750119023,
+          "heap_miss": 81.77426992915571,
+          "dict_optional": 10.411352559458464,
+          "dict_hit": 12.107292568543926
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 977.216675,
+          "render_compiled": 250.099795,
+          "dict_miss": 85.59677007724531,
+          "heap_miss": 84.20635262154974,
+          "dict_optional": 10.793749970616773,
+          "dict_hit": 11.592292576096952
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 956.3573,
+          "render_compiled": 218.725415,
+          "dict_miss": 55.25531247258186,
+          "heap_miss": 83.97791752940975,
+          "dict_optional": 10.5165624700021,
+          "dict_hit": 11.802710068877786
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 986.6176999999999,
+          "render_compiled": 252.463545,
+          "dict_miss": 83.14312508446164,
+          "heap_miss": 86.29968753666617,
+          "dict_optional": 10.650519980117679,
+          "dict_hit": 11.463852424640208
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 976.884375,
+          "render_compiled": 252.04958499999998,
+          "dict_miss": 86.96083488757722,
+          "heap_miss": 90.46541759744287,
+          "dict_optional": 10.695000091800466,
+          "dict_hit": 12.357605010038242
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 933.1020749999999,
+          "render_compiled": 219.183955,
+          "dict_miss": 55.248332500923425,
+          "heap_miss": 82.58583242422901,
+          "dict_optional": 10.673229990061373,
+          "dict_hit": 11.847605055663735
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 252.85375,
+          "compile_and_render": 976.953125,
+          "dict_hit": 12.14875010191463,
+          "dict_optional": 10.868644894799218,
+          "heap_miss": 85.48937490559183,
+          "dict_miss": 84.30864501860924
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 224.889375,
+          "compile_and_render": 943.6958249999999,
+          "dict_hit": 11.80843755719252,
+          "dict_optional": 10.634062491590157,
+          "heap_miss": 87.70447995630093,
+          "dict_miss": 56.51364495861344
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 215.131875,
+          "compile_and_render": 945.025,
+          "dict_hit": 11.836460034828633,
+          "dict_optional": 10.745937615865842,
+          "heap_miss": 84.05260508880019,
+          "dict_miss": 52.55020747426897
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 254.629795,
+          "compile_and_render": 978.44375,
+          "dict_hit": 12.357292434899136,
+          "dict_optional": 10.671562486095354,
+          "heap_miss": 87.48385240323842,
+          "dict_miss": 86.55301993712783
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 218.06395999999998,
+          "compile_and_render": 948.3,
+          "dict_hit": 11.483957496238872,
+          "dict_optional": 10.768227512016892,
+          "heap_miss": 85.59541500289924,
+          "dict_miss": 54.79635248775594
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 255.15,
+          "compile_and_render": 979.5551999999999,
+          "dict_hit": 11.736460000975057,
+          "dict_optional": 10.70802245521918,
+          "heap_miss": 88.71635509422049,
+          "dict_miss": 82.77729240944609
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 252.45729,
+          "compile_and_render": 989.5614499999999,
+          "dict_hit": 11.756667518056929,
+          "dict_optional": 10.863437491934747,
+          "heap_miss": 87.64843747485429,
+          "dict_miss": 87.19093748368323
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 222.584375,
+          "compile_and_render": 940.6,
+          "dict_hit": 12.017292610835284,
+          "dict_optional": 10.627707379171625,
+          "heap_miss": 87.9093749972526,
+          "dict_miss": 55.73572751018219
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 989.276025,
+          "render_compiled": 251.79396,
+          "dict_miss": 88.3737500407733,
+          "heap_miss": 89.47354246629402,
+          "dict_optional": 10.78687491826713,
+          "dict_hit": 11.973125074291602
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 950.4823,
+          "render_compiled": 219.04416500000002,
+          "dict_miss": 54.681875044479966,
+          "heap_miss": 90.7664600526914,
+          "dict_optional": 11.079374962719157,
+          "dict_hit": 11.340729979565367
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 962.4896,
+          "render_compiled": 221.98333499999998,
+          "dict_miss": 54.480832477565855,
+          "heap_miss": 85.8457300637383,
+          "dict_optional": 10.804897465277463,
+          "dict_hit": 12.046460033161566
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 981.109375,
+          "render_compiled": 248.674375,
+          "dict_miss": 86.47531241877005,
+          "heap_miss": 83.24531256221235,
+          "dict_optional": 11.228229996049777,
+          "dict_hit": 11.508647439768538
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 943.98855,
+          "render_compiled": 222.45375,
+          "dict_miss": 56.422707421006635,
+          "heap_miss": 84.67135499813594,
+          "dict_optional": 10.43395750457421,
+          "dict_hit": 11.973335058428347
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 985.27605,
+          "render_compiled": 253.400835,
+          "dict_miss": 88.08083250187337,
+          "heap_miss": 87.4492700677365,
+          "dict_optional": 10.413542477181181,
+          "dict_hit": 12.055727565893903
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 991.9448000000001,
+          "render_compiled": 252.752085,
+          "dict_miss": 84.695105033461,
+          "heap_miss": 86.80312501383014,
+          "dict_optional": 10.75708496500738,
+          "dict_hit": 11.581979924812913
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 952.6052,
+          "render_compiled": 218.843335,
+          "dict_miss": 55.434897512895986,
+          "heap_miss": 84.78635500068776,
+          "dict_optional": 10.520625073695555,
+          "dict_hit": 12.26770764333196
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 254.68083,
+          "compile_and_render": 969.4521,
+          "dict_hit": 11.916769872186705,
+          "dict_optional": 10.629375028656796,
+          "heap_miss": 87.63114499743097,
+          "dict_miss": 84.91135493386537
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 217.944375,
+          "compile_and_render": 950.8573,
+          "dict_hit": 12.052290112478659,
+          "dict_optional": 11.078540119342506,
+          "heap_miss": 89.0982300916221,
+          "dict_miss": 56.10625012195669
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 221.26521,
+          "compile_and_render": 951.23125,
+          "dict_hit": 11.645625054370612,
+          "dict_optional": 10.553229949437082,
+          "heap_miss": 84.06177250435576,
+          "dict_miss": 54.85718749696389
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 252.13895499999998,
+          "compile_and_render": 979.38645,
+          "dict_hit": 11.786772520281374,
+          "dict_optional": 10.837292502401397,
+          "heap_miss": 85.55020744097419,
+          "dict_miss": 81.9246874016244
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 215.804165,
+          "compile_and_render": 944.101025,
+          "dict_hit": 11.991664941888303,
+          "dict_optional": 10.69624995579943,
+          "heap_miss": 83.22218738612719,
+          "dict_miss": 53.21062504663132
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 249.68417000000002,
+          "compile_and_render": 973.984375,
+          "dict_hit": 12.633750011445954,
+          "dict_optional": 10.832082480192184,
+          "heap_miss": 88.12999993097037,
+          "dict_miss": 84.27593755186535
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 250.97854500000003,
+          "compile_and_render": 973.463525,
+          "dict_hit": 11.78374994196929,
+          "dict_optional": 10.837394947884604,
+          "heap_miss": 84.55395756755024,
+          "dict_miss": 82.73301995359361
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 219.005625,
+          "compile_and_render": 962.13125,
+          "dict_hit": 12.550102546811104,
+          "dict_optional": 10.635832441039383,
+          "heap_miss": 84.70760250929743,
+          "dict_miss": 54.55583246657625
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 986.520825,
+          "render_compiled": 254.813125,
+          "dict_miss": 85.73781247832812,
+          "heap_miss": 87.3436449910514,
+          "dict_optional": 10.664480068953708,
+          "dict_hit": 12.171147536719218
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 948.303125,
+          "render_compiled": 213.723545,
+          "dict_miss": 53.347397479228675,
+          "heap_miss": 82.5778124271892,
+          "dict_optional": 10.543957469053566,
+          "dict_hit": 11.531354975886643
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 951.425,
+          "render_compiled": 218.763125,
+          "dict_miss": 54.30552002508193,
+          "heap_miss": 83.08166754432023,
+          "dict_optional": 10.899792541749775,
+          "dict_hit": 11.876042553922161
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 976.44585,
+          "render_compiled": 252.35229500000003,
+          "dict_miss": 90.60510492417961,
+          "heap_miss": 86.37228995212354,
+          "dict_optional": 11.036979994969442,
+          "dict_hit": 11.602604936342686
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 958.7979250000001,
+          "render_compiled": 222.5125,
+          "dict_miss": 55.46999993384816,
+          "heap_miss": 85.44979253201745,
+          "dict_optional": 10.9053123742342,
+          "dict_hit": 11.919582611881196
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 987.439575,
+          "render_compiled": 249.765625,
+          "dict_miss": 89.09885247703642,
+          "heap_miss": 83.36864499142393,
+          "dict_optional": 10.538229980738834,
+          "dict_hit": 12.07124994834885
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "compile_and_render": 1078.1541750000001,
+          "render_compiled": 257.45270999999997,
+          "dict_miss": 87.08103996468708,
+          "heap_miss": 86.08989752246998,
+          "dict_optional": 10.883750073844567,
+          "dict_hit": 11.953852517763153
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "compile_and_render": 951.2948,
+          "render_compiled": 222.18,
+          "dict_miss": 56.01875003776513,
+          "heap_miss": 85.78416745876893,
+          "dict_optional": 11.538124963408336,
+          "dict_hit": 11.571457580430433
+        }
+      }
+    ],
+    [
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 259.495205,
+          "compile_and_render": 975.50835,
+          "dict_hit": 12.109999952372164,
+          "dict_optional": 11.022499966202304,
+          "heap_miss": 86.57656260766089,
+          "dict_miss": 84.80677002808079
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 214.875835,
+          "compile_and_render": 941.004175,
+          "dict_hit": 11.76302001113072,
+          "dict_optional": 10.863437491934747,
+          "heap_miss": 85.68854245822877,
+          "dict_miss": 53.206667507765815
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 222.967915,
+          "compile_and_render": 968.0145749999999,
+          "dict_hit": 11.847707501146942,
+          "dict_optional": 11.099789990112185,
+          "heap_miss": 86.19750005891547,
+          "dict_miss": 53.56062494684011
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 254.73416500000002,
+          "compile_and_render": 982.0791750000001,
+          "dict_hit": 12.096042628400028,
+          "dict_optional": 10.926980030490085,
+          "heap_miss": 86.55531259137206,
+          "dict_miss": 85.66760501707904
+        }
+      }
+    ],
+    [
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 225.720625,
+          "compile_and_render": 1007.2,
+          "dict_hit": 11.909062450286001,
+          "dict_optional": 10.65583259332925,
+          "heap_miss": 85.51104256184772,
+          "dict_miss": 53.97354005253874
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 248.496455,
+          "compile_and_render": 978.73125,
+          "dict_hit": 12.561250041471794,
+          "dict_optional": 10.813855042215437,
+          "heap_miss": 87.9962500766851,
+          "dict_miss": 88.30354257952422
+        }
+      },
+      {
+        "build": "previous_fork",
+        "us": {
+          "render_compiled": 251.86375,
+          "compile_and_render": 981.635425,
+          "dict_hit": 11.8979174294509,
+          "dict_optional": 10.658022511051968,
+          "heap_miss": 90.60937503818423,
+          "dict_miss": 87.95968751655892
+        }
+      },
+      {
+        "build": "fork",
+        "us": {
+          "render_compiled": 216.55979000000002,
+          "compile_and_render": 948.989575,
+          "dict_hit": 11.99072998133488,
+          "dict_optional": 10.771249944809824,
+          "heap_miss": 87.25728999706917,
+          "dict_miss": 56.60343755153008
+        }
+      }
+    ]
+  ],
+  "executable_sha256": {
+    "previous_fork": "df610237782924c8c1e612566ea48eaaece6d0ec59d2c33e4be0bbd17e9f1f39",
+    "fork": "e84ab84f125b7a295acacc0850a7d5a5b31a2d5af98a5a6657cb105294cf90c8"
+  }
+}

@@ -119,6 +119,17 @@ class TestLexer:
             result = tmpl.render()
             assert result.replace(seq, "X") == "1X2X3X4"
 
+    @pytest.mark.parametrize("keep,tail", [(False, "\n"), (True, "\n\n")])
+    def test_mixed_newline_tokens(self, keep, tail):
+        env = Environment(keep_trailing_newline=keep)
+        assert list(env.lex("\r\r\nA\u2028B\r{{x}}\r\n\n")) == [
+            (1, "data", "\n\nA\u2028B\n"),
+            (4, "variable_begin", "{{"),
+            (4, "name", "x"),
+            (4, "variable_end", "}}"),
+            (4, "data", tail),
+        ]
+
     def test_trailing_newline(self, env):
         for keep in [True, False]:
             env = Environment(keep_trailing_newline=keep)

@@ -1045,5 +1045,21 @@ class Parser:
     def parse(self) -> nodes.Template:
         """Parse the whole template into a `Template` node."""
         result = nodes.Template(self.subparse(), lineno=1)
-        result.set_environment(self.environment)
+        if self.extensions or self.environment.extensions or type(self) is not Parser:
+            result.set_environment(self.environment)
+        else:
+            # The built-in parser produces complete nodes with ordinary fields.
+            # Bind them without opening two field iterators per node.
+            pending: t.List[nodes.Node] = [result]
+            while pending:
+                node = pending.pop()
+                node.environment = self.environment
+                for field in node.fields:
+                    value = getattr(node, field)
+                    if isinstance(value, nodes.Node):
+                        pending.append(value)
+                    elif isinstance(value, list):
+                        for child in value:
+                            if isinstance(child, nodes.Node):
+                                pending.append(child)
         return result
