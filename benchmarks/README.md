@@ -1,21 +1,21 @@
-# Виміри Jinja2 on Steroids
+# Jinja2 on Steroids benchmarks
 
-Пряме порівняння оригінальної Jinja2 3.1.6 та повного форка охоплює компіляцію, рендер і збірку каталогу. У JSON збережено час кожного процесу в мікросекундах, версії Python і MarkupSafe та SHA-256 вихідного коду обох пакетів. [Підсумкова таблиця](../README.md) · [40 пар вимірів](upstream-vs-fork.json) · [Сценарій](remaining/measure.py)
+The upstream comparison measures template compilation, rendering and directory builds on Jinja2 3.1.6 and the full fork. The JSON records each process's timings in microseconds, the Python and MarkupSafe versions and the SHA-256 digests of both packages' source code. [Results at a glance](../README.md) · [40 paired measurements](upstream-vs-fork.json) · [Benchmark runner](remaining/measure.py)
 
-## Зміни в бібліотеці
+## Library changes
 
-| Що порівнювали | Результати |
+| Comparison | Results |
 | --- | --- |
-| Звіт із полями словників, перша версія форка проти Jinja2 3.1.6 | [20 блоків, компіляція з рендером і окремий рендер](library-fork.json) |
-| Послідовні зміни в `visit_Template`, `optimizeconst` та `Lexer.tokeniter` | [Методика й таблиці](optimization-candidates.md) · [Обхід дерева](visit-template/samples.json) · [Порівняння вузлів](optimizeconst/samples.json) · [Повтор](optimizeconst/repeat.json) · [Лексер](tokeniter/samples.json) · [Повтор](tokeniter/repeat.json) |
-| Цикли, парсер, кеш відвідувача, параметри макросів, фільтр розширень, Babel, асинхронний `groupby` та збірка | [Результати по функціях](remaining/README.md) · [Перша серія](remaining/samples.json) · [Повтор](remaining/repeat.json) |
-| Усі зміни після перших трьох разом | [40 пар процесів](remaining/combined.json) |
-| Повна й інкрементальна збірка на фінальній версії, 500 файлів | [Перша збірка, повтор і одна правка](remaining/incremental.json) |
-| Початковий аудит за правилами оптимізації Python | [Виміряні кандидати та контрольні варіанти](optimization-candidates.md#аудит-за-десятьма-правилами-зі-статті) · [Сценарій](article_rules.py) · [Контрольний прогін](article-rules.txt) |
+| Dictionary field lookups in the order report, first fork revision against Jinja2 3.1.6 | [20 blocks measuring compile-and-render and rendering alone](library-fork.json) |
+| Successive changes to `visit_Template`, `optimizeconst` and `Lexer.tokeniter` | [Methodology and tables](optimization-candidates.md) · [Tree traversal](visit-template/samples.json) · [Node comparison](optimizeconst/samples.json) · [Node comparison repeat](optimizeconst/repeat.json) · [Lexer](tokeniter/samples.json) · [Lexer repeat](tokeniter/repeat.json) |
+| Loops, parser, visitor cache, macro parameters, filename extension filtering, Babel, async `groupby` and directory builds | [Results by function](remaining/README.md) · [First run](remaining/samples.json) · [Repeat](remaining/repeat.json) |
+| Combined effect of all changes after the first three | [40 process pairs](remaining/combined.json) |
+| Full and incremental builds of 500 files on the final fork | [First build, unchanged rebuild and one edit](remaining/incremental.json) |
+| Initial review against ten Python optimization rules | [Candidates and controls (in Ukrainian)](optimization-candidates.md#%D0%B0%D1%83%D0%B4%D0%B8%D1%82-%D0%B7%D0%B0-%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D1%8C%D0%BC%D0%B0-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0%D0%BC%D0%B8-%D0%B7%D1%96-%D1%81%D1%82%D0%B0%D1%82%D1%82%D1%96) · [Runner](article_rules.py) · [Control run](article-rules.txt) |
 
-## Відтворити пряме порівняння
+## Reproduce the upstream comparison
 
-З кореня клону виконайте команди на CPython 3.12.9. Для кожної пари обидва процеси використовують однаковий `PYTHONHASHSEED`. Порядок чергується між парами. Рендер перевіряється за еталонним SHA-256 HTML, а збірка — за зведеним SHA-256 імен і вмісту 500 модулів. Опція `--output` записує нові спостереження у вказаний файл.
+Run these commands from the repository root with CPython 3.12.9. The two processes in each pair share a `PYTHONHASHSEED`, and run order alternates between pairs. The runner checks the rendered HTML against its reference SHA-256 digest. For directory builds it compares a digest of the names and contents of all 500 generated modules. The `--output` option writes fresh measurements to the specified file.
 
 ```sh
 lab=$(mktemp -d)
@@ -27,16 +27,16 @@ git archive 3.1.6 src | tar -x -C "$lab"
     --group combined --pairs 40 --output "$lab/upstream-vs-fork.json"
 ```
 
-Для поетапного порівняння підготуйте версію після перших трьох змін із вкладеного патча. Для виміру інкрементальної збірки передайте той самий `src` обом варіантам. Сценарій увімкне кеш лише в одному з них. [Команди для обох вимірів](remaining/README.md#відтворення)
+To isolate changes after the first three, apply the included patch to reconstruct that baseline. To compare full and incremental builds on the same code, pass the same `src` directory twice. The runner enables caching for one side of the comparison. [Commands for both comparisons](remaining/README.md#reproduction)
 
-## Виміри інтерпретатора на тому самому звіті
+## Interpreter benchmarks using the same report
 
-У цих серіях змінювали збірку CPython, залишаючи пакети спільними для обох варіантів. Тут збережено історичні виміри, профілі, графіки та експерименти, включно з тими, де виграш у повному рендері не відтворився.
+These experiments varied the CPython build while keeping the Python packages the same. The archive includes profiles, charts and repeat runs, including experiments where a full-report speedup did not repeat.
 
-| Експеримент | Заміри та профілі |
+| Experiment | Measurements and profiles |
 | --- | --- |
-| Версії CPython, пошук атрибутів і екранування HTML | [Звіт, графіки та всі серії](interpreter.md) · [Перший замір](samples.json) · [Порівняння з upstream](upstream-vs-36ff718.json) · [Профілі пошуку](attribute-lookup/) · [Екранування](escape/) |
-| Вартість формування `AttributeError` | [Звіт і повторні заміри](attribute-message/README.md) |
-| Створення об’єктів `Markup` | [Звіт, контрольні сценарії та повтор](markup-construction/README.md) |
-| Генератор шаблону та `str.join` | [Розклад витрат, обидві серії і патчі CPython](yield-join/README.md) |
-| Стек компіляції й рендеру | [Дерева викликів, байткод, JSON-профілі й нативні стеки](call-stack/README.md) |
+| CPython versions, attribute lookup and HTML escaping | [Report, charts and all runs](interpreter.md) · [Initial run](samples.json) · [Upstream comparison](upstream-vs-36ff718.json) · [Lookup profiles](attribute-lookup/) · [Escaping](escape/) |
+| Building an `AttributeError` message | [Report and repeat runs](attribute-message/README.md) |
+| Constructing `Markup` objects | [Report, controls and repeat](markup-construction/README.md) |
+| The template generator and `str.join` | [Timing breakdown, both runs and CPython patches](yield-join/README.md) |
+| Compilation and rendering call stacks | [Call trees, bytecode, JSON profiles and native stacks](call-stack/README.md) |

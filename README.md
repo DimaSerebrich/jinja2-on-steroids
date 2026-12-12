@@ -1,24 +1,24 @@
 # Jinja2 on Steroids
 
-Це форк Jinja2 3.1.6. На HTML-звіті зі 100 замовленнями він витратив **на 14,0% менше часу на компіляцію** і **на 39,9% менше часу на рендер** порівняно з оригінальною Jinja2 3.1.6. Обидва пакети працювали на тому самому CPython 3.12.9 з MarkupSafe 3.0.2. Звіт п’ять разів читає поля словника для кожного замовлення й екранує HTML. [Шаблон](benchmarks/orders.html) · [Сирі виміри](benchmarks/upstream-vs-fork.json)
+On an HTML report for 100 orders, this fork of Jinja2 3.1.6 took **14.0% less time to compile** the template and **39.9% less time to render** it than upstream Jinja2 3.1.6. Both ran on CPython 3.12.9 with MarkupSafe 3.0.2. The report reads five dictionary fields per order and escapes the output for HTML. [Template](benchmarks/orders.html) · [Raw measurements](benchmarks/upstream-vs-fork.json)
 
-| Операція | Jinja2 3.1.6 | Цей форк | Парна зміна часу та 95% інтервал |
+| Operation | Jinja2 3.1.6 | This fork | Paired time change (95% interval) |
 | --- | ---: | ---: | ---: |
-| Компіляція звіту з тексту | 584,2 мкс | 502,8 мкс | −14,04% [−14,56%, −13,23%] |
-| Рендер готового звіту | 222,2 мкс | 133,3 мкс | −39,93% [−40,37%, −39,49%] |
-| Повна збірка 500 малих шаблонів у каталог | 63,5 мс | 60,0 мс | −5,96% [−6,75%, −4,84%] |
+| Compile the report from source | 584.2 µs | 502.8 µs | −14.04% [−14.56%, −13.23%] |
+| Render the compiled report | 222.2 µs | 133.3 µs | −39.93% [−40.37%, −39.49%] |
+| Compile 500 small templates to a directory | 63.5 ms | 60.0 ms | −5.96% [−6.75%, −4.84%] |
 
-Кожен рядок виміряно у 40 парах свіжих процесів із чергуванням порядку. Усі процеси дали однаковий HTML, а повні збірки — однакові 500 Python-модулів. Для шаблонів з іншими даними частка часу на читання зі словників, екранування та компіляцію буде іншою. [Методика й усі серії вимірів](benchmarks/README.md)
+Each row covers 40 pairs of fresh processes, with the run order alternating between pairs. Both versions produced identical HTML and 500 byte-for-byte identical Python modules. The gains depend on how much time a template spends on dictionary lookups, escaping and compilation. [Methodology and benchmark results](benchmarks/README.md)
 
-## Як встановити
+## Installation
 
 ```sh
 python -m pip install "git+https://github.com/DimaSerebrich/jinja2-on-steroids.git@codex/jinja2-3.1.6"
 ```
 
-У клонованому репозиторії можна виконати `python -m pip install .`. Пакет імпортується як `jinja2`.
+To install from a local checkout, run `python -m pip install .`. Import the package as `jinja2`.
 
-## Повторна збірка каталогу
+## Incremental directory builds
 
 ```python
 from jinja2 import Environment, FileSystemLoader
@@ -27,15 +27,15 @@ env = Environment(loader=FileSystemLoader("templates"))
 env.compile_templates("build/templates", zip=None, incremental_key="release-1")
 ```
 
-На 500 малих шаблонах перше створення кешу зайняло **93,7 мс** проти **60,0 мс** для повної збірки тим самим форком. Повтор без змін зайняв **29,8 мс** проти **52,2 мс**. Після правки одного шаблону — **30,0 мс** проти **51,8 мс**. Обидві повторні збірки зекономили близько **43% часу**. [20 пар вимірів](benchmarks/remaining/incremental.json)
+For 500 small templates, creating the cache took **93.7 ms**, compared with **60.0 ms** for a full build on the same fork. With the cache in place, rebuilding took **29.8 ms** with no edits and **30.0 ms** after editing one template. The corresponding full builds took **52.2 ms** and **51.8 ms**. Both incremental rebuilds saved about **43%**. [20 paired measurements](benchmarks/remaining/incremental.json)
 
-Використовуйте окремий вихідний каталог. Зміни тексту шаблонів визначаються автоматично. Оновлюйте ключ, коли змінюєте користувацькі фільтри, тести, політики або зовнішні дані, що впливають на компіляцію. [Поведінка кешу й відновлення після перерваної збірки](benchmarks/remaining/README.md)
+Use a dedicated output directory. The compiler detects template edits automatically. Change the key when custom filters, tests, policies or external data affect compilation. [Cache behavior and recovery after an interrupted build](benchmarks/remaining/README.md)
 
-## Що прискорено
+## What changed
 
-- **Рендер.** Вирази на кшталт `order.customer` швидше читають ключі звичайного словника. Атрибути словника, зокрема `items`, зберігають звичний пріоритет. Прості цикли пропускають створення порожнього словника контексту на кожній ітерації.
-- **Компіляція.** Лексер швидше обробляє переноси рядків. Парсер і генератор коду менше разів обходять дерево шаблону, а оптимізатор пропускає структурне порівняння вузла із самим собою. [Виміри окремих змін](benchmarks/optimization-candidates.md)
-- **Переклади й асинхронні шаблони.** Вилучення 120 повідомлень для Babel без тегів коментарів зайняло приблизно на 26% менше часу. Асинхронний рендер із `groupby` для 1 000 рядків — приблизно на 16% менше. [Виміри та контрольні сценарії](benchmarks/remaining/README.md)
+- **Rendering.** Expressions such as `order.customer` resolve keys faster on plain dictionaries. Dictionary attributes such as `items` retain their usual precedence. Simple loops skip allocating an empty context dictionary on each iteration.
+- **Compilation.** The lexer handles line endings faster. The parser and code generator make fewer passes over the template tree, and the optimizer skips structural comparisons of a node with itself. [Measurements by change](benchmarks/optimization-candidates.md)
+- **Translation and async templates.** Extracting 120 Babel messages without comment tags took about 26% less time. Rendering 1,000 rows with the async `groupby` filter took about 16% less time. [Measurements and controls](benchmarks/remaining/README.md)
 
 ## Jinja
 
